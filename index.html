@@ -212,6 +212,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;text-transform:none;letter-
 .q:hover .box,.q:focus-within .box{min-height:80%}.q:hover blockquote,.q:focus-within blockquote{max-height:320px;opacity:1}
 .q h3{font-size:40px;line-height:1.2;margin-top:auto}.q h3+p{margin-top:4px}
 .q button{position:absolute;inset:0;opacity:0;border:0;background:none;cursor:default}
+.q .plink{position:relative;z-index:2;align-self:flex-start;margin-top:10px;font-size:14px;text-transform:uppercase;border-bottom:1px dashed currentColor}.q .plink:hover{color:var(--blue)}
 .arrows{display:flex;gap:9px;justify-content:center;margin-top:44px}
 .arrows button{width:50px;height:50px;border-radius:50%;border:1px dashed var(--ink);background:none;cursor:pointer;display:grid;place-items:center}.arrows button:hover{background:rgba(255,255,255,.5)}
 .tst .note{margin-top:24px}
@@ -317,17 +318,27 @@ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* work tiles: three rows, same proportions as the reference grid */
 const slot=(c,lab,em)=>`<div class="slot" style="--c:${c.c}" role="img" aria-label="${lab}"><span class="x" style="left:14%;top:16%"></span><b>${esc(c.i)}</b>${em===false?'':`<em>${c.em||'Client photo'}</em>`}</div>`;
+/* client photos (from Cherry's client media folders) and public profile links */
+const P={
+ 'Kevin Naughton Jr.':{img:'kevin',u:'https://www.youtube.com/@KevinNaughtonJr',l:'YouTube'},
+ 'Priyanka Vergadia':{img:'priyanka',u:'https://www.linkedin.com/in/pvergadia/',l:'LinkedIn'},
+ 'Sai Kumar Bysani':{img:'sai',u:'https://thedatahustle.substack.com/',l:'The Data Hustle'},
+ 'Shubham Londhe':{u:'https://www.youtube.com/@TrainWithShubham',l:'YouTube'},
+ 'Jugal Bhatt':{u:'https://jugaldb.substack.com/',l:'Ascend'},
+ 'Nikin Tharan':{img:'nikin'}};
+const pic=(c,suf,lab,em)=>{const p=P[c.n];return p&&p.img?`<img src="c-${p.img}-${suf}.webp" alt="${esc(c.n)}" loading="lazy" style="width:100%;height:100%;object-fit:cover">`:slot(c,lab,em)};
+const lnk=c=>{const p=P[c.n];return p&&p.u?`href="${p.u}" target="_blank" rel="noopener"`:'href="#contact"'};
 const T=[
  [{n:'Kevin Naughton Jr.',i:'KN',t:'Ongoing',c:'#d9ecff',r:'311/385',m:285},{n:'Priyanka Vergadia',i:'PV',t:'6K to 25K',c:'#fde3f1',r:'623/751',m:0},{n:'Sai Kumar Bysani',i:'SB',t:'3K to 46K',c:'#bfe9d4',r:'311/385',m:100}],
  [{n:'Shubham Londhe',i:'SL',t:'16K to 30K',c:'#ffd9c2',r:'573/455',m:90},{n:'Jugal Bhatt',i:'JB',t:'2K to 168K',c:'#fff7a8',r:'702/781',m:0}],
  [{n:'Nikin Tharan',i:'NT',t:'Ongoing',c:'#e4dcff',r:'702/781',m:0},{n:'Your brand',i:'You?',t:'Next',c:'#c9f3ff',r:'573/558',m:90,em:'Start a project'}]];
 const tiles=document.getElementById('tiles');
-tiles.innerHTML=T.map((row,k)=>`<div class="row r${k+1}">${row.map(c=>`<a class="tile fade" href="#contact" style="margin-top:${c.m}px"><div class="ph" style="aspect-ratio:${c.r}">${slot(c,'Photo slot for '+esc(c.n))}</div><h3>${esc(c.n)}<span>${esc(c.t)}</span></h3></a>`).join('')}</div>`).join('');
+tiles.innerHTML=T.map((row,k)=>`<div class="row r${k+1}">${row.map(c=>`<a class="tile fade" ${lnk(c)} style="margin-top:${c.m}px"><div class="ph" style="aspect-ratio:${c.r}">${pic(c,'t','Photo slot for '+esc(c.n))}</div><h3>${esc(c.n)}<span>${esc(c.t)}</span></h3></a>`).join('')}</div>`).join('');
 
 /* client cards */
 const Q=[{n:'Priyanka Vergadia',i:'PV',r:'Senior Director, Microsoft',c:'#fde3f1'},{n:'Kevin Naughton Jr.',i:'KN',r:'Founder, Ferryman. Ex-Google and Amazon',c:'#d9ecff'},{n:'Sai Kumar Bysani',i:'SB',r:'Lead Data Analyst, Data with Sai',c:'#bfe9d4'},{n:'Jugal Bhatt',i:'JB',r:'Software Engineer, Ascend newsletter',c:'#fff7a8'},{n:'Shubham Londhe',i:'SL',r:'Tech creator',c:'#ffd9c2'},{n:'Nikin Tharan',i:'NT',r:'Serial entrepreneur',c:'#e4dcff'}];
 const rail=document.getElementById('rail');
-rail.innerHTML=Q.map(q=>`<article class="q">${slot(q,'Photo slot for '+esc(q.n),false)}<div class="box"><blockquote>${esc(q.n.split(' ')[0])}'s words go here. Two or three lines on what working with Cherry changed.</blockquote><h3>${esc(q.n)}</h3><p>${esc(q.r)}</p></div><button aria-label="Show quote from ${esc(q.n)}"></button></article>`).join('');
+rail.innerHTML=Q.map(q=>{const p=P[q.n]||{};return `<article class="q">${pic(q,'q','Photo slot for '+esc(q.n),false)}<div class="box"><blockquote>${esc(q.n.split(' ')[0])}'s words go here. Two or three lines on what working with Cherry changed.</blockquote><h3>${esc(q.n)}</h3><p>${esc(q.r)}</p>${p.u?`<a class="plink" href="${p.u}" target="_blank" rel="noopener">${esc(p.l)} &#8599;</a>`:''}</div><button aria-label="Show quote from ${esc(q.n)}"></button></article>`}).join('');
 const step=d=>{const c=rail.querySelector('.q');rail.scrollBy({left:d*(c?c.offsetWidth+20:520),behavior:'smooth'})};
 document.getElementById('prev').addEventListener('click',()=>step(-1));
 document.getElementById('next').addEventListener('click',()=>step(1));
