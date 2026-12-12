@@ -177,8 +177,31 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 .slot .x{--xc:var(--ink)}
 @media(max-width:800px){.stage .pin{height:100vh}.panel{margin:0 10px;padding:90px 16px 60px}#tiles{aspect-ratio:auto;display:grid;row-gap:48px}.tile{position:static;width:auto}}
 </style>
+<style>
+.stage .pin.reels{background:linear-gradient(180deg,#fff 0%,#fde3f1 46%,var(--pink) 100%);overflow:hidden}
+.reels .rh{position:absolute;left:0;right:0;top:110px;text-align:center;z-index:4}
+.reels .rk{font-size:16px;margin-bottom:14px}
+.reels .rrow{position:absolute;left:0;right:0;top:470px;height:344px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.reels .rtrack{display:flex;gap:18px;width:max-content;animation:rmq 60s linear infinite}
+.reels .rtrack figure{position:relative;margin:0;width:314px;height:344px;border-radius:24px;overflow:hidden;background:#111;flex:none}
+.reels .rtrack video,.reels .rfeat video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.reels .rtrack figcaption{position:absolute;left:14px;bottom:12px;font-size:11px;letter-spacing:.06em;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+@keyframes rmq{to{transform:translateX(-50%)}}
+.reels .rfeat{position:absolute;left:50%;top:330px;width:454px;height:650px;margin:0 0 0 -227px;border-radius:24px;overflow:hidden;z-index:3;background:#111;box-shadow:0 18px 48px rgba(0,0,0,.26)}
+.reels .rfeat video{transition:opacity .8s var(--e)}
+.reels .rfeat video.off{opacity:0}
+.reels .rfeat::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgba(244,159,205,0),var(--pink));pointer-events:none}
+.reels .rchip{position:absolute;left:16px;top:16px;z-index:2;display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:rgba(3,1,9,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font-size:11px;letter-spacing:.08em}
+.reels .rchip i{width:8px;height:8px;border-radius:50%;background:var(--pink)}
+@media(max-width:800px){.reels .rh{top:90px;padding:0 20px}.reels .rrow{top:46vh;height:240px}.reels .rtrack figure{width:200px;height:240px;border-radius:18px}.reels .rfeat{width:62vw;height:calc(62vw * 1.43);margin-left:-31vw;top:36vh}}
+@media(prefers-reduced-motion:reduce){.reels .rtrack{animation:none}}
+</style>
 <div class="stage">
-  <div class="pin"><img src="pin.webp" alt="A woman in a red dress lying on a red floor, holding pink flowers" width="2400" height="1600" loading="lazy"></div>
+  <div class="pin reels" id="reels" aria-labelledby="reelsH">
+    <div class="rh"><p class="rk">Reels we made</p><h2 class="h70 split" id="reelsH">Made With Our Creators</h2></div>
+    <div class="rrow" aria-hidden="true"><div class="rtrack" id="rtrack"></div></div>
+    <figure class="rfeat" id="rfeat"><video muted playsinline loop preload="metadata"></video><video muted playsinline loop preload="metadata"></video><figcaption class="rchip"><span id="rname"></span><i></i></figcaption></figure>
+  </div>
   <section class="panel" id="work">
     <div class="head"><h2 class="h70 split">Stories Told Through<br>Tech Creators</h2><p class="fade">Every account is more than content. It's a person, a voice and a story told every week.</p></div>
     <div id="tiles"></div>
@@ -420,6 +443,22 @@ const T=[
 const tiles=document.getElementById('tiles');
 tiles.innerHTML=T.map(c=>`<a class="tile" ${lnk(c)} style="--x:${c.x};--t:${c.y};--w:${c.w}"><div class="ph" data-ap="y48 s.98 d${c.d} t1.1 v.15" style="aspect-ratio:${c.r}">${pic(c,'t','Photo slot for '+esc(c.n))}</div><h3>${esc(c.n)}<span>${esc(c.t)}</span></h3></a>`).join('');
 
+
+/* reels: a moving row of client videos with one featured in front, cycling */
+(()=>{const R=[['jugal','Jugal Bhatt'],['kevin','Kevin Naughton Jr.'],['priyanka','Priyanka Vergadia'],['sai1','Sai Kumar Bysani'],['sai2','Sai Kumar Bysani']];
+const tr=document.getElementById('rtrack'),ft=document.getElementById('rfeat'),nm=document.getElementById('rname');if(!tr||!ft)return;
+const cell=([f,n])=>`<figure><video muted playsinline loop preload="metadata" poster="r-${f}.jpg" data-src="r-${f}.mp4"></video><figcaption>${esc(n.toUpperCase())}</figcaption></figure>`;
+const list=[...R,...R].map(cell).join('');tr.innerHTML=list+list;
+const vs=[...ft.querySelectorAll('video')];let k=0,cur=0,on=false,tm=0;
+const show=i=>{const [f,n]=R[i%R.length],a=vs[cur],b=vs[1-cur];b.poster='r-'+f+'.jpg';b.src='r-'+f+'.mp4';b.play().catch(()=>{});b.classList.remove('off');a.classList.add('off');cur=1-cur;nm.textContent=n.toUpperCase()};
+vs[1].classList.add('off');
+const start=()=>{if(on)return;on=true;tr.querySelectorAll('video').forEach(v=>{if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})});
+  if(!vs[cur].src){const [f,n]=R[0];vs[cur].poster='r-'+f+'.jpg';vs[cur].src='r-'+f+'.mp4';nm.textContent=n.toUpperCase()}vs[cur].play().catch(()=>{});
+  if(!rm)tm=setInterval(()=>show(++k),4500)};
+const stop=()=>{if(!on)return;on=false;clearInterval(tm);document.querySelectorAll('#reels video').forEach(v=>v.pause())};
+nm.textContent=R[0][1].toUpperCase();vs[0].poster='r-'+R[0][0]+'.jpg';
+new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?start():stop()),{rootMargin:'200px 0px'}).observe(document.getElementById('reels'));
+})();
 /* client cards */
 const Q=[{n:'Priyanka Vergadia',i:'PV',r:'Senior Director, Microsoft',c:'#fde3f1'},{n:'Kevin Naughton Jr.',i:'KN',r:'Founder, Ferryman. Ex-Google and Amazon',c:'#d9ecff'},{n:'Sai Kumar Bysani',i:'SB',r:'Lead Data Analyst, Data with Sai',c:'#bfe9d4'},{n:'Jugal Bhatt',i:'JB',r:'Software Engineer, Ascend newsletter',c:'#fff7a8'},{n:'Shubham Londhe',i:'SL',r:'Tech creator',c:'#ffd9c2'},{n:'Nikin Tharan',i:'NT',r:'Serial entrepreneur',c:'#e4dcff'},{n:'Sairam Sundaresan',i:'SS',r:'AI engineering leader. Author, AI for the Rest of Us',c:'#fff1c9'},{n:'Sohan Sethi',i:'SS',r:'Data analytics creator',c:'#ffe1d6'}];
 const rail=document.getElementById('rail');
