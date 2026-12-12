@@ -9,7 +9,7 @@ Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.
 - **Name:** Cherry Media House (legal name Cherry Media House Private Limited)
 - **What it is:** an AI-native content, growth and partnerships agency for tech creators, founders and the brands that want to reach their audiences
 - **Founded:** 2024
-- **Based in:** San Francisco, USA, working with founders and creators worldwide
+- **Based in:** San Francisco, USA (2261 Market Street #68141, San Francisco, CA 94114), working with founders and creators worldwide
 - **Founders:** Muskan Agarwal and Yash Agarwal
 - **Clients:** 30+ creators and brands, including YC-backed founders
 - **Website:** https://thecherrymedia.com
