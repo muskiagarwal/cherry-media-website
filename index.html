@@ -128,13 +128,13 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 .hero .intro{position:absolute;left:18.75vw;top:15vh;width:208px}
 .hero .tag{position:absolute;left:6.94vw;top:52.9%;display:flex;align-items:center;gap:37px}
 .hero .tag .hand{font-size:clamp(56px,8.33vw,120px);line-height:1.3;letter-spacing:-.02em;color:var(--yellow);text-transform:lowercase}
-.hero .tag .btn{height:52px}.hero .tag .btn i{width:52px}
+.hero .tag .btn{height:52px}.hero .tag .btn>i:not(.lead){width:52px}
 .hero h1{position:absolute;left:0;right:0;top:70.2%;text-align:center;font-size:clamp(60px,10.55vw,152px);line-height:1;color:var(--yellow)}
 .x{position:absolute;width:22px;height:22px;z-index:2}.x::before,.x::after{content:"";position:absolute}.x::before{left:0;right:0;top:50%;height:1px;background:repeating-linear-gradient(90deg,var(--xc,#fff) 0 2px,transparent 2px 4px)}.x::after{top:0;bottom:0;left:50%;width:1px;background:repeating-linear-gradient(180deg,var(--xc,#fff) 0 2px,transparent 2px 4px)}
-@media(max-width:800px){.hero .bg img,.hero .bg video{object-position:72% 45%}.hero .intro{left:20px;top:96px}.hero .tag{left:20px;top:auto;bottom:34vh;flex-direction:column;align-items:flex-start;gap:12px}.hero h1{top:auto;bottom:9vh;text-align:left;padding:0 20px}}
+@media(max-width:800px){.hero .bg img,.hero .bg video{object-position:80% 45%}.hero::after{background:linear-gradient(180deg,rgba(3,1,9,.45),transparent 26%,transparent 42%,rgba(3,1,9,.78) 100%)}.hero .in{display:flex;flex-direction:column;padding:96px 20px 9vh}.hero .intro,.hero .tag,.hero h1{position:static}.hero .intro{width:auto;max-width:230px;margin-bottom:auto}.hero .tag{display:contents}.hero .tag .hand{order:1;font-size:clamp(52px,15vw,68px);line-height:1.1}.hero h1{order:2;text-align:left;padding:0;font-size:clamp(60px,18vw,84px);margin-top:-4px}.hero .tag .btn{order:3;margin-top:26px;align-self:flex-start}}
 </style>
 <section class="hero" id="top" aria-label="Introduction">
-  <div class="bg" id="heroBg"><video autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video></div>
+  <div class="bg" id="heroBg"><video autoplay muted loop playsinline preload="auto" poster="hero-reels.jpg" aria-hidden="true"><source src="hero-reels.mp4" type="video/mp4"></video></div>
   <span class="x" style="left:12.6%;top:40.5%"></span><span class="x" style="left:53.5%;top:37.5%"></span><span class="x" style="left:86.5%;top:73.5%"></span>
   <div class="in">
     <p class="intro rise" data-d=".15">We’re Cherry Media House, we help tech creators grow and help brands reach them</p>
@@ -146,13 +146,13 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 <style>
 .about{background:linear-gradient(180deg,var(--lilac) 0%,#fff 42%);padding:130px 40px;text-align:center}
 .about figure{position:relative;margin:0 auto;width:min(540px,100%);aspect-ratio:540/680;overflow:hidden;background:#000}
-.about figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.about figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .about .cap{margin:24px auto 0;max-width:446px}
 .about h2{margin:24px auto 40px;max-width:998px}
 .about .btn{--b:var(--pink)}.about .two{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 </style>
 <section class="about" id="about">
-  <figure><img src="about-muskan.webp" alt="Muskan Agarwal, co-founder of Cherry Media House, raising a cocktail and holding a slice of pizza at a party" width="1080" height="1360" loading="lazy"></figure>
+  <figure><img src="about-muskan2.webp" alt="Muskan Agarwal, co-founder of Cherry Media House, in a band of warm light against a dark teal wall" width="1080" height="1360" loading="lazy"></figure>
   <p class="cap fade">Content, growth and partnerships for tech creators and the brands that work with them</p>
   <h2 class="h70 split">We Help Tech Creators Grow Into Voices People Trust, And Help Brands Reach Them.</h2>
   <div class="two fade"><a class="btn" href="#services" data-tab="creators"><span>I’m a creator</span><i><svg width="20" height="14"><use href="#ar"/></svg></i></a><a class="btn" href="#services" data-tab="brands" style="--b:var(--blue)"><span>I’m a brand</span><i><svg width="20" height="14"><use href="#ar"/></svg></i></a></div>
@@ -268,7 +268,7 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 .pp i::after{content:"";width:10px;height:10px;border-radius:50%;background:#fff}
 .pp span{font:400 24px/1.2 var(--hand);letter-spacing:-.01em;text-transform:lowercase;width:150px}
 .mile .say{position:absolute;z-index:2;left:72.8%;top:817px;width:263px;font-size:18px}
-@media(max-width:800px){.mile{height:900px}.mile h2{max-width:none}.mile .say{left:20px;top:auto;bottom:60px}.pp{left:20px!important}.pp:nth-of-type(2){top:300px!important}.pp:nth-of-type(3){top:400px!important}.pp:nth-of-type(4){top:500px!important}.pp:nth-of-type(5){top:600px!important}}
+@media(max-width:800px){.mile{height:auto;padding:90px 20px 70px}.mile h2{max-width:none;margin:0}.mile .pic{top:150px}.mile .pp{position:relative;left:auto!important;top:auto!important;margin-top:26px}.mile h2+.pp,.mile .pic+h2+.pp{margin-top:150px}.mile .pp span{width:auto;max-width:260px;text-shadow:0 1px 3px rgba(3,1,9,.55),0 1px 16px rgba(3,1,9,.6)}.mile .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 14%,rgba(3,1,9,.42) 34%,rgba(3,1,9,.42) 74%,transparent 92%);pointer-events:none}.mile .say{position:relative;left:auto;top:auto;bottom:auto;width:auto;margin-top:150px}}
 </style>
 <section class="mile" aria-labelledby="mileH">
   <div class="pic"><img src="mile.webp" alt="A young man lying in the grass among white daisies, looking at the camera" width="2400" height="1600" loading="lazy"></div>
@@ -351,7 +351,7 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 .cta .r+h2{margin-left:6.8vw}
 .cta .btn{--b:var(--pink)}
 .cta .loc{position:absolute;z-index:2;left:60px;top:1153px;display:flex;gap:10px;font-size:24px;line-height:1.4}
-@media(max-width:800px){.cta{height:auto;padding:110px 20px 0}.cta .words{position:relative;left:0;top:0}.cta .r+h2{margin-left:0}.cta figure{position:relative;left:0;top:0;width:100%;margin-top:30px}.cta .loc{left:20px;top:auto;bottom:40px}}
+@media(max-width:800px){.cta{height:auto;padding:100px 20px 0;display:flex;flex-direction:column}.cta .words,.cta .r{display:contents}.cta h2{order:1;font-size:clamp(64px,19vw,92px)}.cta .r+h2{margin-left:0}.cta .btn{order:3;align-self:flex-start;margin-top:28px!important}.cta .loc{order:4;position:static;margin-top:22px;font-size:18px}.cta figure{order:5;position:relative;left:0;top:0;width:100%;margin-top:24px}}
 </style>
 <section class="cta" id="contact" aria-labelledby="ctaH">
   <figure class="ctafig"><img src="cta.webp" alt="A man in glasses taking a call on an orange phone" width="1800" height="2700" loading="lazy"></figure>
