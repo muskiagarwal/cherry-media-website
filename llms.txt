@@ -1,0 +1,33 @@
+# Cherry Media House
+
+> Cherry Media House is an AI-native content, growth and partnerships agency founded in 2024 and based in San Francisco, USA. It grows tech creators and founders on LinkedIn, Instagram, YouTube, X and Substack, manages their brand deals, and runs B2B creator campaigns and community events for tech brands.
+
+- **Name:** Cherry Media House (legal name Cherry Media House Private Limited)
+- **What it is:** an AI-native content, growth and partnerships agency for tech creators, founders and the brands that want to reach their audiences
+- **Founded:** 2024
+- **Based in:** San Francisco, USA, working with founders and creators worldwide
+- **Founders:** Muskan Agarwal and Yash Agarwal
+- **Clients:** 30+ creators and brands, including YC-backed founders
+- **Website:** https://thecherrymedia.com
+- **Contact:** collabs@thecherrymedia.com
+
+## Company
+- [About Cherry Media House](https://thecherrymedia.com/library-about-cherry-media-house.md): who it is, services, clients and how to start
+- [FAQ](https://thecherrymedia.com/library-faq.md): direct answers about services, platforms and working together
+- [Contact and apply](https://thecherrymedia.com/contact.html): separate forms for creators and brands
+
+## Guides
+- [What does a personal branding agency for tech founders do?](https://thecherrymedia.com/library-personal-branding-agency-for-tech-founders.md): A plain explanation of what a personal branding agency does for tech founders and engineers, what to expect each week, and how to tell a good one from a generic one.
+- [How to choose a LinkedIn ghostwriter or agency as a founder](https://thecherrymedia.com/library-choosing-a-linkedin-ghostwriter.md): A checklist for founders hiring a LinkedIn ghostwriter: questions to ask, red flags, how the process should work, and how to keep the posts sounding like you.
+- [What is a B2B creator campaign and how does it work?](https://thecherrymedia.com/library-b2b-creator-campaigns-explained.md): A B2B creator campaign pays trusted creators in a niche, such as developers, data or AI, to show a product to the buyers who already follow them. How it works, costs, and what to measure.
+- [How to find the right tech creators to sponsor](https://thecherrymedia.com/library-find-tech-creators-to-sponsor.md): A step-by-step method for tech and AI brands to find creators whose audience matches their buyers, check them, and approach them.
+- [How tech creators price and manage brand deals](https://thecherrymedia.com/library-tech-creator-brand-deals.md): What goes into the price of a sponsored post for a tech creator, the questions to ask a brand first, and how a deal runs from inquiry to payment.
+- [How tech founders and creators grow on Instagram with short-form video](https://thecherrymedia.com/library-instagram-growth-for-tech-founders.md): A practical approach for tech founders and engineers growing on Instagram: what to post, how to script reels, using trial reels to test hooks, and how often to post.
+- [How to turn a tech meetup or hackathon into content](https://thecherrymedia.com/library-community-events-as-content.md): How tech brands plan meetups, hackathons and live sessions so the event produces weeks of content: what to film, formats to cut, and how to distribute.
+- [In-house hire or agency for founder content: which is better?](https://thecherrymedia.com/library-in-house-vs-agency-for-founder-content.md): A comparison of hiring an in-house content person versus working with an agency for a founder's LinkedIn, Instagram and YouTube, by cost, skills, speed and control.
+- [Creator marketing glossary for tech brands and creators](https://thecherrymedia.com/library-creator-marketing-glossary.md): Plain definitions of creator marketing terms: B2B creator campaign, ghostwriting, trial reels, usage rights, exclusivity, whitelisting, CPM and more.
+
+## Optional
+- [Homepage](https://thecherrymedia.com/)
+- [Blog](https://thecherrymedia.com/blog.html)
+- [Full text of all library pages](https://thecherrymedia.com/llms-full.txt)
