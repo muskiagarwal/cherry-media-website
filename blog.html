@@ -222,6 +222,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;text-transform:none;letter-
 {
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(rm){const hv=document.querySelector('#heroBg video');if(hv){hv.removeAttribute('autoplay');hv.pause()}}
 
 /* letter roll on nav, footer and notes links */
 const roll=(host,txt)=>{if(!txt||txt.querySelector('.rr-roll'))return;const t=txt.textContent;txt.classList.add('rr-txt','rr-on');host.classList.add('rr-host');
@@ -376,7 +377,7 @@ function wave(box,o){
 W.cmhFx={dither,wave};
 const css=document.createElement('style');css.textContent='.wv>img,.wv>canvas,.wv:hover>*{transform:none!important}';document.head.appendChild(css);
 const q=(s,f,o)=>document.querySelectorAll(s).forEach(el=>f(el,o));
-q('#heroBg',dither,{through:true});q('.about figure',dither,{through:true});q('.stage .pin',dither,{through:true});q('.mile .pic',dither,{through:true});
+q('.about figure',dither,{through:true});q('.stage .pin',dither,{through:true});q('.mile .pic',dither,{through:true});
 q('.tile .ph',wave);q('.post .ph',wave);q('.bcard .m',wave);
 })();
 </script>

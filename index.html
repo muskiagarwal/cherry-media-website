@@ -121,8 +121,8 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 </nav>
 
 <style>
-.hero{position:relative;height:100vh;min-height:640px;overflow:hidden;color:#fff;background:#1a3c63}
-.hero .bg{position:absolute;inset:0}.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero{position:relative;height:100vh;min-height:640px;overflow:hidden;color:#fff;background:#05060a}
+.hero .bg{position:absolute;inset:0;background:#05060a}.hero .bg img,.hero .bg video{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,1,9,.22),transparent 20%,transparent 60%,rgba(3,1,9,.25));pointer-events:none}
 .hero .in{position:absolute;inset:0;z-index:2}
 .hero .intro{position:absolute;left:18.75vw;top:15vh;width:208px}
@@ -131,10 +131,10 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 .hero .tag .btn{height:52px}.hero .tag .btn i{width:52px}
 .hero h1{position:absolute;left:0;right:0;top:70.2%;text-align:center;font-size:clamp(60px,10.55vw,152px);line-height:1;color:var(--yellow)}
 .x{position:absolute;width:22px;height:22px;z-index:2}.x::before,.x::after{content:"";position:absolute}.x::before{left:0;right:0;top:50%;height:1px;background:repeating-linear-gradient(90deg,var(--xc,#fff) 0 2px,transparent 2px 4px)}.x::after{top:0;bottom:0;left:50%;width:1px;background:repeating-linear-gradient(180deg,var(--xc,#fff) 0 2px,transparent 2px 4px)}
-@media(max-width:800px){.hero .bg img{object-position:80% 40%}.hero .intro{left:20px;top:96px}.hero .tag{left:20px;top:auto;bottom:34vh;flex-direction:column;align-items:flex-start;gap:12px}.hero h1{top:auto;bottom:9vh;text-align:left;padding:0 20px}}
+@media(max-width:800px){.hero .bg img,.hero .bg video{object-position:72% 45%}.hero .intro{left:20px;top:96px}.hero .tag{left:20px;top:auto;bottom:34vh;flex-direction:column;align-items:flex-start;gap:12px}.hero h1{top:auto;bottom:9vh;text-align:left;padding:0 20px}}
 </style>
 <section class="hero" id="top" aria-label="Introduction">
-  <div class="bg" id="heroBg"><img src="hero.webp" alt="A person in a black beanie and face scarf looking out over blue mountain ridges at dusk" width="2400" height="1600" fetchpriority="high"></div>
+  <div class="bg" id="heroBg"><video autoplay muted loop playsinline preload="auto" poster="hero-poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video></div>
   <span class="x" style="left:12.6%;top:40.5%"></span><span class="x" style="left:53.5%;top:37.5%"></span><span class="x" style="left:86.5%;top:73.5%"></span>
   <div class="in">
     <p class="intro rise" data-d=".15">We’re Cherry Media House, we help tech creators grow and help brands reach them</p>
@@ -395,6 +395,7 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 {
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(rm){const hv=document.querySelector('#heroBg video');if(hv){hv.removeAttribute('autoplay');hv.pause()}}
 
 /* letter roll on nav, footer and notes links */
 const roll=(host,txt)=>{if(!txt||txt.querySelector('.rr-roll'))return;const t=txt.textContent;txt.classList.add('rr-txt','rr-on');host.classList.add('rr-host');
@@ -697,7 +698,7 @@ function wave(box,o){
 W.cmhFx={dither,wave};
 const css=document.createElement('style');css.textContent='.wv>img,.wv>canvas,.wv:hover>*{transform:none!important}';document.head.appendChild(css);
 const q=(s,f,o)=>document.querySelectorAll(s).forEach(el=>f(el,o));
-q('#heroBg',dither,{through:true});q('.about figure',dither,{through:true});q('.stage .pin',dither,{through:true});q('.mile .pic',dither,{through:true});
+q('.about figure',dither,{through:true});q('.stage .pin',dither,{through:true});q('.mile .pic',dither,{through:true});
 q('.tile .ph',wave);q('.post .ph',wave);q('.bcard .m',wave);
 })();
 </script>
