@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cherry Media House</title>
 <meta name="claude:search" content="An editorial, photo-led agency website for Cherry Media House, a studio that helps tech creators grow and helps brands reach them through creator campaigns and community events. Visitors scroll through a full-bleed outdoor hero, client case study tiles, a stack of colourful service cards with a switch for creators and brands, milestones, client cards, a 3D floating photo gallery, notes and a contact call to action. It looks like a fashion magazine portfolio with Instrument Serif headlines, DM Mono captions, handwritten notes and smooth scroll animation.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif&family=Liu+Jian+Mao+Cao&family=Mynerve&display=swap" rel="stylesheet">
@@ -115,7 +117,7 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 </header>
 <nav class="menu" id="menu" aria-label="Site menu">
   <figure><img src="menu.webp" alt="A hiker in a yellow beanie standing among autumn trees below snowy peaks" width="900" height="1349" loading="lazy"></figure>
-  <ul><li><a href="#top">Home</a></li><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#notes">Notes</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul><li><a href="#top">Home</a></li><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="#contact">Contact</a></li></ul>
 </nav>
 
 <style>
@@ -162,7 +164,7 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 .panel{position:relative;z-index:1;margin:0 20px;background:#fff;padding:130px 40px 91px}
 .panel .head{text-align:center;margin-bottom:54px}
 .panel .head h2{max-width:533px;margin:0 auto}.panel .head p{max-width:515px;margin:18px auto 0}
-#tiles{container-type:inline-size;position:relative;--u:calc(100cqw / 1305);aspect-ratio:1305/2665}
+#tiles{container-type:inline-size;position:relative;--u:calc(100cqw / 1305);aspect-ratio:1305/3575}
 .tile{position:absolute;left:calc(var(--u) * var(--x));top:calc(var(--u) * var(--t));width:calc(var(--u) * var(--w))}
 .tile .ph{position:relative;overflow:hidden;background:#000}
 .tile .ph>*{transition:transform 1.2s var(--e)}.tile:hover .ph>*{transform:scale(1.04)}
@@ -313,11 +315,11 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 @media(max-width:800px){.posts{grid-template-columns:1fr;gap:56px}.notes{padding:100px 20px}}
 </style>
 <section class="notes" id="notes" aria-labelledby="notesH">
-  <div class="top"><h2 class="h70 split" id="notesH">Notes From The Content World</h2><a href="#notes" class="fade">All notes</a></div>
+  <div class="top"><h2 class="h70 split" id="notesH">Notes From The Content World</h2><a href="blog.html" class="fade">All blogs</a></div>
   <div class="posts">
-    <a class="post fade" href="#notes"><div class="ph" style="aspect-ratio:361/376"><img src="blog1.webp" alt="A woman in a black blazer sitting in a golden field" width="1200" height="1800" loading="lazy" style="object-position:50% 28%"><span class="hand">Personal brand</span></div><h3>Why Founders Should Post Before They Need To</h3><p>Trust is built long before the fundraise</p></a>
-    <a class="post fade" href="#notes"><div class="ph" style="aspect-ratio:583/682"><img src="blog2.webp" alt="A phone on a small tripod filming a purple and orange sunset" width="1400" height="933" loading="lazy"><span class="hand">Reels</span></div><h3>The Trial Reels Playbook</h3><p>Testing hooks without touching your main feed</p></a>
-    <a class="post fade" href="#notes"><div class="ph" style="aspect-ratio:361/477"><img src="blog3.webp" alt="A camera on a tripod recording a person working at a desk" width="1200" height="800" loading="lazy"><span class="hand">Brand deals</span></div><h3>How We Price A Creator Brand Deal</h3><p>Rates, scope and the questions to ask first</p></a>
+    <a class="post fade" href="blog-why-founders-should-post.html"><div class="ph" style="aspect-ratio:361/376"><img src="blog1.webp" alt="A woman in a black blazer sitting in a golden field" width="1200" height="1800" loading="lazy" style="object-position:50% 28%"><span class="hand">Personal brand</span></div><h3>Why Founders Should Post Before They Need To</h3><p>Trust is built long before the fundraise</p></a>
+    <a class="post fade" href="blog-trial-reels-playbook.html"><div class="ph" style="aspect-ratio:583/682"><img src="blog2.webp" alt="A phone on a small tripod filming a purple and orange sunset" width="1400" height="933" loading="lazy"><span class="hand">Reels</span></div><h3>The Trial Reels Playbook</h3><p>Testing hooks without touching your main feed</p></a>
+    <a class="post fade" href="blog-pricing-a-creator-brand-deal.html"><div class="ph" style="aspect-ratio:361/477"><img src="blog3.webp" alt="A camera on a tripod recording a person working at a desk" width="1200" height="800" loading="lazy"><span class="hand">Brand deals</span></div><h3>How We Price A Creator Brand Deal</h3><p>Rates, scope and the questions to ask first</p></a>
   </div>
 </section>
 
@@ -360,7 +362,7 @@ addEventListener('pageshow',function(e){if(e.persisted)kill()})}catch(_){if(o&&o
 <footer class="foot">
   <div class="cols">
     <div class="lead"><p class="split">Helping tech creators and brands get seen.</p><a class="btn fade" href="mailto:collabs@thecherrymedia.com"><span>Let’s start work</span><i><svg width="20" height="14"><use href="#ar"/></svg></i></a></div>
-    <div><h4>All Pages</h4><ul><li><a href="#top">Home</a></li><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#notes">Notes</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>All Pages</h4><ul><li><a href="#top">Home</a></li><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="#contact">Contact</a></li></ul></div>
     <div><h4>Social Media</h4><ul><li><a href="#contact">Linkedin</a></li><li><a href="#contact">Instagram</a></li><li><a href="#contact">X (Twitter)</a></li></ul></div>
     <div class="contact"><h4>Contact</h4><ul><li><a href="mailto:collabs@thecherrymedia.com">collabs@thecherrymedia.com</a></li><li><a href="https://thecherrymedia.com">thecherrymedia.com</a></li></ul></div>
   </div>
@@ -399,8 +401,10 @@ const P={
  'Priyanka Vergadia':{img:'priyanka',u:'https://www.linkedin.com/in/pvergadia/',l:'LinkedIn'},
  'Sai Kumar Bysani':{img:'sai',u:'https://thedatahustle.substack.com/',l:'The Data Hustle'},
  'Shubham Londhe':{u:'https://www.youtube.com/@TrainWithShubham',l:'YouTube'},
- 'Jugal Bhatt':{u:'https://jugaldb.substack.com/',l:'Ascend'},
- 'Nikin Tharan':{img:'nikin'}};
+ 'Jugal Bhatt':{img:'jugal',u:'https://jugaldb.substack.com/',l:'Ascend'},
+ 'Nikin Tharan':{img:'nikin'},
+ 'Sohan Sethi':{img:'sohan',u:'https://www.linkedin.com/in/sohansethi/',l:'LinkedIn'},
+ 'Sairam Sundaresan':{img:'sairam',u:'https://newsletter.artofsaience.com/',l:'Gradient Ascent'}};
 const pic=(c,suf,lab,em)=>{const p=P[c.n];return p&&p.img?`<img src="c-${p.img}-${suf}.webp" alt="${esc(c.n)}" loading="lazy" style="width:100%;height:100%;object-fit:cover">`:slot(c,lab,em)};
 const lnk=c=>{const p=P[c.n];return p&&p.u?`href="${p.u}" target="_blank" rel="noopener"`:'href="#contact"'};
 const T=[
@@ -410,12 +414,14 @@ const T=[
  {n:'Shubham Londhe',i:'SL',t:'16K to 30K',c:'#ffd9c2',x:6,y:1024,w:562,r:'562/446',d:0},
  {n:'Jugal Bhatt',i:'JB',t:'2K to 168K',c:'#fff7a8',x:610,y:938,w:688,r:'688/765',d:.12},
  {n:'Nikin Tharan',i:'NT',t:'Ongoing',c:'#e4dcff',x:7,y:1850,w:688,r:'688/765',d:0},
- {n:'Your brand',i:'You?',t:'Next',c:'#c9f3ff',x:737,y:1937,w:562,r:'562/547',d:.12,em:'Start a project'}];
+ {n:'Sohan Sethi',i:'SS',t:'Ongoing',c:'#ffe1d6',x:737,y:1937,w:562,r:'562/547',d:.12},
+ {n:'Your brand',i:'You?',t:'Next',c:'#c9f3ff',x:6,y:2846,w:562,r:'562/446',d:0,em:'Start a project'},
+ {n:'Sairam Sundaresan',i:'SS',t:'Ongoing',c:'#fff1c9',x:610,y:2760,w:688,r:'688/765',d:.12}];
 const tiles=document.getElementById('tiles');
 tiles.innerHTML=T.map(c=>`<a class="tile" ${lnk(c)} style="--x:${c.x};--t:${c.y};--w:${c.w}"><div class="ph" data-ap="y48 s.98 d${c.d} t1.1 v.15" style="aspect-ratio:${c.r}">${pic(c,'t','Photo slot for '+esc(c.n))}</div><h3>${esc(c.n)}<span>${esc(c.t)}</span></h3></a>`).join('');
 
 /* client cards */
-const Q=[{n:'Priyanka Vergadia',i:'PV',r:'Senior Director, Microsoft',c:'#fde3f1'},{n:'Kevin Naughton Jr.',i:'KN',r:'Founder, Ferryman. Ex-Google and Amazon',c:'#d9ecff'},{n:'Sai Kumar Bysani',i:'SB',r:'Lead Data Analyst, Data with Sai',c:'#bfe9d4'},{n:'Jugal Bhatt',i:'JB',r:'Software Engineer, Ascend newsletter',c:'#fff7a8'},{n:'Shubham Londhe',i:'SL',r:'Tech creator',c:'#ffd9c2'},{n:'Nikin Tharan',i:'NT',r:'Serial entrepreneur',c:'#e4dcff'}];
+const Q=[{n:'Priyanka Vergadia',i:'PV',r:'Senior Director, Microsoft',c:'#fde3f1'},{n:'Kevin Naughton Jr.',i:'KN',r:'Founder, Ferryman. Ex-Google and Amazon',c:'#d9ecff'},{n:'Sai Kumar Bysani',i:'SB',r:'Lead Data Analyst, Data with Sai',c:'#bfe9d4'},{n:'Jugal Bhatt',i:'JB',r:'Software Engineer, Ascend newsletter',c:'#fff7a8'},{n:'Shubham Londhe',i:'SL',r:'Tech creator',c:'#ffd9c2'},{n:'Nikin Tharan',i:'NT',r:'Serial entrepreneur',c:'#e4dcff'},{n:'Sairam Sundaresan',i:'SS',r:'AI engineering leader. Author, AI for the Rest of Us',c:'#fff1c9'},{n:'Sohan Sethi',i:'SS',r:'Data analytics creator',c:'#ffe1d6'}];
 const rail=document.getElementById('rail');
 rail.innerHTML=Q.map(q=>{const p=P[q.n]||{};return `<article class="q">${pic(q,'q','Photo slot for '+esc(q.n),false)}<div class="box"><blockquote>${esc(q.n.split(' ')[0])}’s words go here. Two or three lines on what working with Cherry changed.</blockquote><h3>${esc(q.n)}</h3><p>${esc(q.r)}</p>${p.u?`<a class="plink" href="${p.u}" target="_blank" rel="noopener">${esc(p.l)} &#8599;</a>`:''}</div><button aria-label="Show quote from ${esc(q.n)}"></button></article>`}).join('');
 const step=d=>{const c=rail.querySelector('.q');rail.scrollBy({left:d*(c?c.offsetWidth+20:520),behavior:'smooth'})};

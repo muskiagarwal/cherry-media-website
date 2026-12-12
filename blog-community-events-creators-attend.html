@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Running Events Creators Actually Attend | Cherry Media House</title>
+<meta name="description" content="Small rooms, real conversations. A packed hall looks good in photos, but the best conversations happen in rooms of 30 to 60 people. Creators and founders come to meet each o">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif&family=Liu+Jian+Mao+Cao&family=Mynerve&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#030109;--yellow:#f7ff19;--pink:#f49fcd;--lilac:#f2b8e8;--blue:#41c7ff;--green:#2ce17a;--aqua:#19ffd9;--sky:#00c0f6;--serif:"Instrument Serif",Georgia,serif;--mono:"DM Mono",ui-monospace,monospace;--hand:"Mynerve","Comic Sans MS",cursive;--brush:"Liu Jian Mao Cao","Mynerve",cursive;--e:cubic-bezier(.22,1,.36,1);--h70:clamp(40px,4.86vw,70px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.4 var(--mono);letter-spacing:-.01em;text-transform:uppercase;overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-feature-settings:"blwf","cv03","cv04","cv09","cv11"}
+*{font-feature-settings:"blwf","cv03","cv04","cv09","cv11"!important}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit}p{margin:0}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;text-transform:none;letter-spacing:0;line-height:1.1;margin:0}
+.h70{font-size:var(--h70);line-height:1.1}
+.hand{font-family:var(--hand);text-transform:none;letter-spacing:normal}
+.btn{display:inline-flex;gap:3px;height:48px;font-size:18px;font-weight:500;line-height:1.2;letter-spacing:normal;color:var(--ink)}.btn span{display:flex;align-items:center;padding:13px 16px;background:var(--b,#fff);border-radius:6px}.btn i{display:grid;place-items:center;width:48px;background:var(--b,#fff);font-style:normal;border-radius:6px}.btn svg{width:22px;height:16px}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.w{display:inline-block}
+.note{font-size:13px;opacity:.55;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* landing: camera viewfinder preloader (iris opens onto the hero) */
+#cmh-intro{position:fixed;inset:0;z-index:2147483600;overflow:hidden;color:#030109;animation:cmh-safe 0s 8s forwards;--ri-in:24px;--ri-arm:30px;--ri-fs:11px}
+#cmh-intro .ri-bg{position:absolute;inset:0;background:#F49FCD}
+#cmh-intro.focus{pointer-events:none}
+#cmh-intro.focus .ri-bg{opacity:0;transition:opacity 1ms linear 520ms}
+#cmh-intro .ri-iris{position:absolute;left:50%;top:50%;width:0;height:0;visibility:hidden}
+#cmh-intro.focus .ri-iris{visibility:visible;animation:cmh-iris-in 360ms cubic-bezier(.4,0,.2,1) 140ms both;transform:rotate(38deg);transition:transform 1300ms cubic-bezier(.65,0,.35,1) 520ms}
+#cmh-intro .ri-iris i{position:absolute;left:calc(var(--ri-r) * -1);top:-2px;width:calc(var(--ri-r) * 2);height:calc(var(--ri-r) + 4px);background:linear-gradient(to bottom,rgba(255,255,255,.22),rgba(255,255,255,.07) 22px,rgba(255,255,255,0) 160px),#F49FCD;box-shadow:inset 0 1px 0 rgba(255,255,255,.45);transform-origin:var(--ri-r) 2px;transform:rotate(var(--a));transition:transform 1300ms cubic-bezier(.65,0,.35,1) 520ms}
+#cmh-intro.focus .ri-iris i{transform:rotate(var(--a)) translateY(calc(var(--ri-r) + 8px))}
+#cmh-intro .ri-frame{position:absolute;inset:var(--ri-in);z-index:2;pointer-events:none;opacity:0;transform:scale(1.04);animation:cmh-frame-in 1.1s cubic-bezier(.22,1,.36,1) .25s forwards}
+#cmh-intro .ri-frame b{position:absolute;width:var(--ri-arm);height:var(--ri-arm);border:0 solid #030109}
+#cmh-intro .ri-frame .tl{left:0;top:0;border-width:1.5px 0 0 1.5px}#cmh-intro .ri-frame .tr{right:0;top:0;border-width:1.5px 1.5px 0 0}
+#cmh-intro .ri-frame .bl{left:0;bottom:0;border-width:0 0 1.5px 1.5px}#cmh-intro .ri-frame .br{right:0;bottom:0;border-width:0 1.5px 1.5px 0}
+#cmh-intro .ri-frame span{position:absolute;bottom:calc(var(--ri-arm) * .5 - .5em);font:500 var(--ri-fs)/1 "DM Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+#cmh-intro .ri-frame .ex{left:calc(var(--ri-arm) + 10px)}#cmh-intro .ri-frame .fr{right:calc(var(--ri-arm) + 10px)}
+#cmh-intro.focus .ri-frame{animation:cmh-frame-snap 520ms cubic-bezier(.4,0,.2,1) forwards,cmh-frame-out 420ms cubic-bezier(.4,0,.2,1) 520ms forwards}
+#cmh-intro .ri-aim{position:absolute;left:50%;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;z-index:2;opacity:0;background:linear-gradient(#030109,#030109) center/1.5px 100% no-repeat,linear-gradient(#030109,#030109) center/100% 1.5px no-repeat}
+#cmh-intro.focus .ri-aim{animation:cmh-aim-in 420ms cubic-bezier(.22,1,.36,1) 180ms both,cmh-aim-out 380ms cubic-bezier(.4,0,.2,1) 520ms forwards}
+#cmh-intro .ri-logo{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:3;transition:opacity 440ms cubic-bezier(.4,0,.2,1),transform 560ms cubic-bezier(.4,0,.2,1)}
+#cmh-intro.focus .ri-logo{opacity:0;transform:scale(.86)}
+#cmh-intro svg{display:block;width:clamp(190px,19.4vw,410px);height:auto;overflow:visible;animation:cmh-settle 2.4s cubic-bezier(.22,1,.36,1) both}
+#cmh-intro path{fill:#030109;fill-opacity:0;stroke:#030109;stroke-width:.5;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:1;animation:cmh-draw 1s cubic-bezier(.45,0,.25,1) forwards,cmh-fill .7s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes cmh-settle{from{transform:scale(.94)}to{transform:scale(1)}}@keyframes cmh-draw{to{stroke-dashoffset:0}}@keyframes cmh-fill{to{fill-opacity:1}}
+@keyframes cmh-frame-in{to{opacity:1;transform:scale(1)}}@keyframes cmh-iris-in{from{opacity:0}to{opacity:1}}
+@keyframes cmh-aim-in{from{opacity:0;transform:scale(1.4)}to{opacity:1;transform:scale(1)}}@keyframes cmh-aim-out{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(.7)}}
+@keyframes cmh-frame-snap{from{opacity:1;transform:scale(1)}to{opacity:1;transform:scale(.975)}}@keyframes cmh-frame-out{from{opacity:1;transform:scale(.975)}to{opacity:0;transform:scale(.99)}}
+@keyframes cmh-safe{to{visibility:hidden;pointer-events:none}}
+@media(max-width:809.98px){#cmh-intro{--ri-in:16px;--ri-arm:22px;--ri-fs:9.5px}}
+/* letter roll on links */
+.rr-txt.rr-on{position:relative;-webkit-text-fill-color:transparent}
+.rr-roll{position:absolute;left:0;top:0;white-space:nowrap;pointer-events:none;-webkit-text-fill-color:currentColor}
+.rr-c{display:inline-block;position:relative;vertical-align:top;clip-path:inset(0 -0.6em)}
+.rr-a,.rr-b{display:block;transition:transform .55s cubic-bezier(.76,0,.24,1);transition-delay:var(--rr-d,0ms)}
+.rr-b{position:absolute;left:0;top:0;transform:translateY(105%)}
+.rr-host:hover .rr-a,.rr-host:focus-visible .rr-a{transform:translateY(-105%)}
+.rr-host:hover .rr-b,.rr-host:focus-visible .rr-b{transform:translateY(0)}
+/* button hover: arrow jumps to the front, label tilts and rolls */
+.btn{--bw:48px;--be:cubic-bezier(.65,0,.35,1)}.hero .tag .btn{--bw:52px}
+.btn>span,.btn>i{transition:transform .5s var(--be),width .5s var(--be),margin .5s var(--be)}
+.btn>i.lead{width:0;margin-right:-3px;transform:scale(0);overflow:hidden}
+.btn .bl{display:block;height:1.2em;overflow:hidden;font-weight:inherit}.btn .bl em{display:block;font-style:normal;transition:transform .5s var(--be)}
+.btn.btn:hover>i.lead,.btn.btn:focus-visible>i.lead{width:var(--bw);margin-right:0;transform:none}
+.btn.btn:hover>i:last-child,.btn.btn:focus-visible>i:last-child{width:0;margin-left:-3px;transform:scale(0)}
+.btn.btn:hover>span,.btn.btn:focus-visible>span{transform:rotate(3deg)}
+.btn:hover .bl em,.btn:focus-visible .bl em{transform:translateY(-100%)}
+@media(prefers-reduced-motion:reduce){.rr-a,.rr-b,.btn>span,.btn>i,.btn .bl em{transition:none}}
+@media(max-width:600px){.notes .top{flex-wrap:wrap;gap:16px}.notes .top a{font-size:18px}}
+</style>
+</head>
+</head>
+<body class="inner">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ar" viewBox="0 0 20 14"><path d="M1 7h17M12 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9"/></symbol></svg>
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:50;height:56px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 40px;color:#fff;border-bottom:1px solid rgba(255,255,255,.3);transition:color .5s var(--e),background .5s var(--e),border-color .5s}
+.nav.solid{color:var(--ink);background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-color:transparent}
+.nav button{background:none;border:0;padding:8px 0;cursor:pointer;display:flex;align-items:center;gap:8px;justify-self:start}
+.bars{width:20px;height:7px;position:relative}.bars::before,.bars::after{content:"";position:absolute;left:0;right:0;height:1.6px;background:currentColor;transition:transform .5s var(--e),top .5s var(--e)}.bars::before{top:0}.bars::after{top:5.5px}
+.menu-open .bars::before{top:3px;transform:rotate(45deg)}.menu-open .bars::after{top:3px;transform:rotate(-45deg)}
+.logo{font-family:var(--brush);font-size:32px;line-height:1;text-transform:uppercase;letter-spacing:0}
+.nav .navcta{justify-self:end}
+.prog{position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--yellow);transform-origin:0 50%;transform:scaleX(0)}
+.menu{position:fixed;inset:0;z-index:40;background:rgba(255,255,255,.6);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .6s var(--e),visibility .6s}
+.menu-open .menu{opacity:1;visibility:visible}.menu-open .nav{color:var(--ink);border-color:transparent;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.menu ul{list-style:none;margin:0;padding:0;text-align:center}.menu li{overflow:hidden}
+.menu a{display:block;font:400 clamp(44px,4.44vw,64px)/.96 var(--serif);transform:translateY(105%);transition:transform .9s var(--e),opacity .3s}
+.menu-open .menu a{transform:none}.menu ul:hover a{opacity:.35}.menu ul a:hover{opacity:1}
+.menu figure{position:absolute;left:40px;top:96px;margin:0;width:354px;height:374px;overflow:hidden;opacity:0;transform:translateY(24px);transition:opacity .8s var(--e) .15s,transform .8s var(--e) .15s}
+.menu-open .menu figure{opacity:1;transform:none}.menu figure img{width:100%;height:100%;object-fit:cover}
+@media(max-width:800px){.nav{padding:0 20px}.menu figure{display:none}.logo{font-size:28px}}
+</style>
+<header class="nav" id="nav">
+  <button id="menuBtn" aria-expanded="false" aria-controls="menu"><span>Menu</span><span class="bars" aria-hidden="true"></span></button>
+  <a class="logo" href="index.html" aria-label="Cherry Media House, home">Cherry</a>
+  <a class="navcta" href="#contact">Contact us</a>
+  <span class="prog" id="prog"></span>
+</header>
+<nav class="menu" id="menu" aria-label="Site menu">
+  <figure><img src="menu.webp" alt="A hiker in a yellow beanie standing among autumn trees below snowy peaks" width="900" height="1349" loading="lazy"></figure>
+  <ul><li><a href="index.html">Home</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#work">Work</a></li><li><a href="index.html#services">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+<style>
+.inner .nav{color:var(--ink);border-bottom-color:rgba(3,1,9,.14)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:#fff;padding:6px 10px;font-size:16px;line-height:22px;letter-spacing:-.01em}
+/* blog listing */
+.blist{background:linear-gradient(180deg,var(--blue) 0%,var(--blue) 60%,#fff 100%);padding:100px 40px 130px}
+.blist h1{font-size:clamp(84px,17.85vw,257px);line-height:1;letter-spacing:-.01em}
+.filters{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:48px;padding-bottom:16px;border-bottom:1px solid var(--ink)}
+.filters button{background:none;border:0;padding:0;cursor:pointer;font:400 28px/1.4 var(--serif);text-transform:none;letter-spacing:0;opacity:.45;transition:opacity .4s var(--e)}
+.filters button:hover,.filters button[aria-pressed="true"]{opacity:1}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 20px;align-items:start;margin-top:48px}
+.bcard .m{position:relative;overflow:hidden;aspect-ratio:435/340;background:#fff}
+.bcard.tall .m{aspect-ratio:435/580}
+.bcard .m img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--e)}
+.bcard:hover .m img{transform:scale(1.04)}
+.bcard .tags{margin-top:16px}
+.bcard h2{font-size:clamp(28px,2.78vw,40px);line-height:1.2;margin-top:13px;max-width:420px}
+.bcard[hidden]{display:none}
+/* post */
+.phero{min-height:100vh;padding:100px 40px 60px;background:linear-gradient(180deg,var(--c) 0%,var(--c) 50%,#fff 100%)}
+.phero .row,.art .row{display:flex;justify-content:space-between;gap:40px}
+.phero .info{width:40.6%}
+.phero h1,.art aside h2{font-size:var(--h70);line-height:1.1}
+.phero h1{margin-top:12px}
+.byline{margin-top:30px}
+.phero .cover{width:43.2%;aspect-ratio:615/640;margin:0;overflow:hidden}
+.phero .cover img,.art figure img{width:100%;height:100%;object-fit:cover}
+.art{padding:58px 40px 130px;background:#fff}
+.art aside{width:40.6%;align-self:flex-start;position:sticky;top:100px}
+.share{margin-top:40px}
+.share ul{list-style:none;margin:12px 0 0;padding:0;display:flex;gap:22px}
+.share button{background:none;border:0;padding:0;cursor:pointer}
+.art .body{width:43.2%}
+.art .body h2{font-size:40px;line-height:1.4;text-transform:capitalize}
+.art .body p{font-size:18px;line-height:1.4;margin-top:30px}
+.art figure{margin:40px 0;aspect-ratio:615/436;overflow:hidden}
+.art .body p+h2{margin-top:40px}
+@media(max-width:800px){
+ .blist{padding:96px 20px 100px}.filters{gap:6px 20px}.filters button{font-size:22px}
+ .bgrid{grid-template-columns:1fr;gap:48px}.bcard.tall .m{aspect-ratio:435/340}
+ .phero{padding:96px 20px 40px;min-height:0}.phero .row,.art .row{flex-direction:column}
+ .phero .info,.phero .cover,.art aside,.art .body{width:100%}
+ .art{padding:40px 20px 90px}.art aside{position:static}.art aside h2{display:none}.share{margin:0 0 32px}.art .body h2{font-size:32px}.art .body p{font-size:16px}
+}
+</style>
+<style>
+.notes{padding:130px 40px}
+.notes .top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:46px}
+.notes h2{max-width:460px}
+.notes .top a{font-size:24px;line-height:1.4;letter-spacing:normal}
+.posts{display:grid;grid-template-columns:361fr 583fr 361fr;gap:20px;align-items:start}
+.post .ph{position:relative;overflow:hidden}.post .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--e)}.post:hover .ph img{transform:scale(1.04)}
+.post .ph .hand{position:absolute;left:24px;top:22px;color:var(--yellow);font-family:var(--brush);font-size:28px;line-height:1;text-transform:capitalize;letter-spacing:normal}
+.post h3{font-size:clamp(28px,2.78vw,40px);line-height:1.2;margin:20px 0 14px}
+.notes .note{text-align:left;margin-top:40px}
+@media(max-width:800px){.posts{grid-template-columns:1fr;gap:56px}.notes{padding:100px 20px}}
+</style>
+<main id="top">
+<section class="phero" style="--c:var(--aqua)" aria-labelledby="pT">
+  <div class="row">
+    <div class="info">
+      <div class="tags"><span>Events</span><span>2026</span></div>
+      <h1 class="split" id="pT">Running Events Creators Actually Attend</h1>
+      <p class="byline">By Cherry Media House · 21.10.2026</p>
+    </div>
+    <figure class="cover"><img src="blog6.webp" alt="An audience seated in a warm lit theatre listening to a talk" style="object-position:50% 50%"></figure>
+  </div>
+</section>
+<article class="art">
+  <div class="row">
+    <aside><h2>Running Events Creators Actually Attend</h2><div class="share"><p>Share this article</p><ul><li><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fthecherrymedia.com%2Fblog-community-events-creators-attend" target="_blank" rel="noopener">Linkedin</a></li><li><a href="https://x.com/intent/post?url=https%3A%2F%2Fthecherrymedia.com%2Fblog-community-events-creators-attend&amp;text=Running%20Events%20Creators%20Actually%20Attend" target="_blank" rel="noopener">X</a></li><li><button type="button" id="copy" data-url="https://thecherrymedia.com/blog-community-events-creators-attend">Copy link</button></li></ul></div></aside>
+    <div class="body"><h2>Small Rooms Work Better</h2><p>A packed hall looks good in photos, but the best conversations happen in rooms of 30 to 60 people. Creators and founders come to meet each other, not to sit through a long talk. We keep the agenda short and leave most of the time for people to talk.</p><figure><img src="svc-ev.webp" alt="A young man coding on a laptop at a busy hackathon" loading="lazy"></figure><h2>Give People Something To Do</h2><p>A hackathon, a live teardown or a voice only build challenge. Events with a clear activity break the ice for you. Nobody has to stand alone wondering who to talk to, because everyone is already working on the same thing.</p><figure><img src="blog-ws.webp" alt="People listening at a workshop in a bright white room" loading="lazy"></figure><h2>Plan The Content Before The Day</h2><p>Every event we run is also a content shoot. We plan the shots, the short interviews and the recap reel ahead of time, so the event keeps working long after it ends. The people who came share it, and the people who missed it want to come to the next one.</p></div>
+  </div>
+</article>
+<section class="notes" aria-labelledby="moreH">
+  <div class="top"><h2 class="h70 split" id="moreH">Insights From The Content World</h2><a href="blog.html">All blogs</a></div>
+  <div class="posts">
+    <a class="post" href="blog-why-founders-should-post.html"><div class="ph" style="aspect-ratio:361/376"><img src="blog1.webp" alt="A woman in a black blazer sitting in a golden field" loading="lazy" style="object-position:50% 28%"><span class="hand">Personal Brand</span></div><h3>Why Founders Should Post Before They Need To</h3><p>Trust is built long before the fundraise</p></a>
+    <a class="post" href="blog-trial-reels-playbook.html"><div class="ph" style="aspect-ratio:583/682"><img src="blog2.webp" alt="A phone on a small tripod filming a purple and orange sunset" loading="lazy" style="object-position:50% 50%"><span class="hand">Reels</span></div><h3>The Trial Reels Playbook</h3><p>Testing hooks without touching your main feed</p></a>
+    <a class="post" href="blog-pricing-a-creator-brand-deal.html"><div class="ph" style="aspect-ratio:361/477"><img src="blog3.webp" alt="A camera on a tripod recording a person working at a desk" loading="lazy" style="object-position:50% 50%"><span class="hand">Brand Deals</span></div><h3>How We Price A Creator Brand Deal</h3><p>Rates, scope and the questions to ask first</p></a>
+  </div>
+</section>
+</main>
+<style>
+.cta{position:relative;height:1350px;overflow:hidden;background:linear-gradient(180deg,#fff 0%,var(--aqua) 50%,#fff 97.5%)}
+.cta figure{position:absolute;left:3%;top:100px;margin:0;width:min(52vw,780px);aspect-ratio:2/3}
+.cta figure img{width:100%;height:100%;object-fit:contain;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 98%),linear-gradient(90deg,#000 84%,transparent 99%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,#000 72%,transparent 98%),linear-gradient(90deg,#000 84%,transparent 99%);mask-composite:intersect}
+.cta .words{position:absolute;z-index:2;left:49.9%;top:137px;right:20px}
+.cta h2{font-size:clamp(72px,11.94vw,172px);line-height:1;letter-spacing:-.01em}
+.cta .r{display:flex;align-items:flex-start;gap:59px;flex-wrap:wrap;margin-bottom:12px}.cta .r .btn{margin-top:84px}
+.cta .r+h2{margin-left:6.8vw}
+.cta .btn{--b:var(--pink)}
+.cta .loc{position:absolute;z-index:2;left:60px;top:1153px;display:flex;gap:10px;font-size:24px;line-height:1.4}
+@media(max-width:800px){.cta{height:auto;padding:110px 20px 0}.cta .words{position:relative;left:0;top:0}.cta .r+h2{margin-left:0}.cta figure{position:relative;left:0;top:0;width:100%;margin-top:30px}.cta .loc{left:20px;top:auto;bottom:40px}}
+</style>
+<section class="cta" id="contact" aria-labelledby="ctaH">
+  <figure class="ctafig"><img src="cta.webp" alt="A man in glasses taking a call on an orange phone" width="1800" height="2700" loading="lazy"></figure>
+  <div class="words"><div class="r"><h2 class="split" id="ctaH" data-words="b12 y40 g.06 t1.1 v.3">Ready</h2><a class="btn fade" href="mailto:collabs@thecherrymedia.com"><span>Contact us</span><i><svg width="20" height="14"><use href="#ar"/></svg></i></a></div><h2 class="split" data-words="b12 y40 g.1 t1.1 v.3 d.2">To Grow?</h2></div>
+  <p class="loc"><svg width="16" height="21" viewBox="0 0 16 20" aria-hidden="true" style="margin-top:5px"><path d="M8 0a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" fill="currentColor"/></svg><span>Based in<br>Kanpur, India</span></p>
+</section>
+<style>
+.foot{position:relative;padding:140px 40px 26px;background:#fff;overflow:hidden}
+.foot .cols{display:grid;grid-template-columns:minmax(0,1fr) 200px 200px 218px;column-gap:30px}
+.foot .lead p{font:400 clamp(28px,2.78vw,40px)/1.2 var(--serif);text-transform:none;letter-spacing:0;margin:0 0 30px;max-width:349px}
+.foot .lead .btn{--b:var(--pink)}
+.foot h4{font-size:20px;line-height:1.2;margin-bottom:20px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.foot ul a{transition:opacity .3s}.foot ul a:hover{opacity:.5}
+.foot .contact a{overflow-wrap:break-word}
+.mark{margin:99px 0 0;font:400 clamp(60px,18.75vw,270px)/.85 var(--serif);letter-spacing:-.01em;text-transform:none;text-align:center;position:relative;z-index:2}
+.mark span{display:block}
+.endpic{position:relative;height:778px;margin:27px -40px 0}
+.endpic img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 28%);mask-image:linear-gradient(180deg,transparent 0,#000 28%)}
+.endpic .hand{position:absolute;left:0;right:0;bottom:16%;text-align:center;color:var(--yellow);font-size:clamp(40px,4.3vw,62px);text-transform:lowercase}
+.legal{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:10px 40px;margin:0 -40px -26px;background:var(--green)}
+.legal span{justify-self:end}
+@media(max-width:800px){.foot{padding:110px 20px 26px}.foot .cols{grid-template-columns:1fr 1fr;row-gap:40px}.foot .lead,.foot .contact{grid-column:1/-1}.legal{margin:0 -20px -26px;padding:10px 20px;grid-template-columns:1fr;gap:6px}.legal span{justify-self:start}.endpic{margin:-30px -20px 0;height:70vh}}
+</style>
+<footer class="foot">
+  <div class="cols">
+    <div class="lead"><p class="split">Helping tech creators and brands get seen.</p><a class="btn fade" href="mailto:collabs@thecherrymedia.com"><span>Let’s start work</span><i><svg width="20" height="14"><use href="#ar"/></svg></i></a></div>
+    <div><h4>All Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="index.html#work">Work</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#services">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Social Media</h4><ul><li><a href="#contact">Linkedin</a></li><li><a href="#contact">Instagram</a></li><li><a href="#contact">X (Twitter)</a></li></ul></div>
+    <div class="contact"><h4>Contact</h4><ul><li><a href="mailto:collabs@thecherrymedia.com">collabs@thecherrymedia.com</a></li><li><a href="https://thecherrymedia.com">thecherrymedia.com</a></li></ul></div>
+  </div>
+  <p class="mark" id="mark" aria-label="Cherry Media"><span>Cherry</span> <span>Media</span></p>
+  <div class="endpic"><img src="foot.webp" alt="The Milky Way glowing over a dark mountain ridge" width="2400" height="1600" loading="lazy" id="endImg"><span class="x" style="left:41%;top:62%"></span><span class="x" style="left:85%;top:80%"></span></div>
+  <div class="legal"><a href="#contact">Privacy Policy</a><a href="#top">Back to top</a><span>&copy; 2026 Cherry Media House</span></div>
+</footer>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* letter roll on nav, footer and notes links */
+const roll=(host,txt)=>{if(!txt||txt.querySelector('.rr-roll'))return;const t=txt.textContent;txt.classList.add('rr-txt','rr-on');host.classList.add('rr-host');
+ const r=document.createElement('span');r.className='rr-roll';r.setAttribute('aria-hidden','true');
+ r.innerHTML=[...t].map((c,i)=>{const ch=c===' '?'&nbsp;':esc(c);return `<span class="rr-c" style="--rr-d:${i*16}ms"><span class="rr-a">${ch}</span><span class="rr-b">${ch}</span></span>`}).join('');txt.appendChild(r)};
+const wrapRoll=a=>{const s=document.createElement('span');s.textContent=a.textContent;a.textContent='';a.appendChild(s);roll(a,s)};
+roll(document.getElementById('menuBtn'),document.querySelector('#menuBtn>span'));
+document.querySelectorAll('.navcta,.foot ul a,.legal a,.notes .top a').forEach(wrapRoll);
+/* buttons: leading arrow and rolling label */
+document.querySelectorAll('.btn').forEach(b=>{const s=b.querySelector(':scope>span'),i=b.querySelector(':scope>i');if(!s||!i)return;
+ const lead=i.cloneNode(true);lead.classList.add('lead');lead.setAttribute('aria-hidden','true');b.insertBefore(lead,s);
+ const t=s.textContent;s.innerHTML=`<b class="bl"><em>${esc(t)}</em><em aria-hidden="true">${esc(t)}</em></b>`});
+
+/* split headings into words */
+document.querySelectorAll('.split').forEach(el=>{const walk=n=>[...n.childNodes].forEach(ch=>{
+  if(ch.nodeType===3){const f=document.createDocumentFragment();ch.textContent.split(/(\s+)/).forEach(p=>{if(!p)return;if(/^\s+$/.test(p))f.append(' ');else{const s=document.createElement('span');s.className='w';s.textContent=p;f.append(s)}});ch.replaceWith(f)}
+  else if(ch.nodeType===1&&ch.tagName!=='BR')walk(ch)});walk(el)});
+
+/* menu */
+const btn=document.getElementById('menuBtn');
+const setMenu=o=>{document.documentElement.classList.toggle('menu-open',o);btn.setAttribute('aria-expanded',o)};
+btn.addEventListener('click',()=>setMenu(!document.documentElement.classList.contains('menu-open')));
+document.querySelectorAll('.menu a').forEach((a,k)=>{a.style.transitionDelay=(.05+k*.05)+'s';a.addEventListener('click',()=>setMenu(false))});
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+
+
+const EZ='cubic-bezier(.22,1,.36,1)';
+const apOpt=(str,def)=>{const o={...def};(str||'').trim().split(/\s+/).forEach(t=>{if(!t)return;const k=t[0],v=parseFloat(t.slice(1));if(!isNaN(v))o[k]=v});return o};
+
+const apRun=()=>{if(rm||!('IntersectionObserver' in window))return;const groups=new Map();
+ const add=(el,v,fn)=>{if(!groups.has(v))groups.set(v,new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.__ap();groups.get(v).unobserve(e.target)}}),{threshold:v}));el.__ap=fn;groups.get(v).observe(el)};
+ document.querySelectorAll('[data-ap]').forEach(el=>{const o=apOpt(el.dataset.ap,{y:16,s:1,d:0,t:.9,v:.3,b:0});
+  const from={opacity:0,translate:`0 ${o.y}px`,scale:String(o.s),filter:o.b?`blur(${o.b}px)`:'none'};Object.assign(el.style,from);
+  add(el,o.v,()=>{el.animate([from,{opacity:1,translate:'0 0',scale:'1',filter:o.b?'blur(0px)':'none'}],{duration:o.t*1000,delay:o.d*1000,easing:EZ,fill:'forwards'}).onfinish=()=>{el.style.opacity='';el.style.translate='';el.style.scale='';el.style.filter=''}})});
+ document.querySelectorAll('.split').forEach(el=>{const o=apOpt(el.dataset.words,{b:8,y:24,g:.06,t:.9,v:.35,d:0});const ws=[...el.querySelectorAll('.w')];
+  const from={opacity:.001,translate:`0 ${o.y}px`,filter:`blur(${o.b}px)`};ws.forEach(w=>Object.assign(w.style,from));
+  add(el,o.v,()=>ws.forEach((w,i)=>w.animate([from,{opacity:1,translate:'0 0',filter:'blur(0px)'}],{duration:o.t*1000,delay:(o.d+i*o.g)*1000,easing:EZ,fill:'forwards'}).onfinish=()=>{w.style.opacity='';w.style.translate='';w.style.filter=''}))})};
+apRun();
+
+
+
+document.querySelectorAll('.share a').forEach(wrapRoll);
+/* nav state and progress */
+const nav=document.getElementById('nav'),prog=document.getElementById('prog');
+const onScroll=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;nav.classList.toggle('solid',y>20);prog.style.transform=`scaleX(${h>0?y/h:0})`};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const apSet=(sel,cfg)=>document.querySelectorAll(sel).forEach(el=>{if(!el.dataset.ap)el.dataset.ap=cfg});
+
+apSet('.phero .tags','y16 d.1');apSet('.byline','y16 d.5');apSet('.phero .cover','y48 s.98 d.2 t1.1 v.1');
+apSet('.art aside','y16');document.querySelectorAll('.art .body>*').forEach(el=>el.dataset.ap=el.tagName==='FIGURE'?'y48 s.98 t1.1 v.15':'y16 v.2');
+document.querySelectorAll('.post').forEach((p,k)=>p.dataset.ap=k?`y48 s.98 d${(k*.12).toFixed(2)} t1.1 v.15`:'y16 t1.1 v.15');
+const cp=document.getElementById('copy');if(cp)cp.addEventListener('click',()=>{const u=cp.dataset.url;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{cp.textContent='Copied';setTimeout(()=>cp.textContent='Copy link',1600)}).catch(()=>{})});
+
+apRun();
+}
+</script>
+</body>
+</html>
