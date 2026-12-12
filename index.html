@@ -445,10 +445,10 @@ tiles.innerHTML=T.map(c=>`<a class="tile" ${lnk(c)} style="--x:${c.x};--t:${c.y}
 
 
 /* reels: a moving row of client videos with one featured in front, cycling */
-(()=>{const R=[['jugal','Jugal Bhatt'],['kevin','Kevin Naughton Jr.'],['priyanka','Priyanka Vergadia'],['sai1','Sai Kumar Bysani'],['sai2','Sai Kumar Bysani']];
+(()=>{const R=[['sohan','Sohan Sethi'],['jugal','Jugal Bhatt'],['muskan','Muskan Agarwal'],['sai','Sai Kumar Bysani'],['kevin','Kevin Naughton Jr.'],['priyanka','Priyanka Vergadia'],['sairam','Sairam Sundaresan'],['jugal2','Jugal Bhatt'],['muskan2','Muskan Agarwal']];
 const tr=document.getElementById('rtrack'),ft=document.getElementById('rfeat'),nm=document.getElementById('rname');if(!tr||!ft)return;
 const cell=([f,n])=>`<figure><video muted playsinline loop preload="metadata" poster="r-${f}.jpg" data-src="r-${f}.mp4"></video><figcaption>${esc(n.toUpperCase())}</figcaption></figure>`;
-const list=[...R,...R].map(cell).join('');tr.innerHTML=list+list;
+const list=R.map(cell).join('');tr.innerHTML=list+list;
 const vs=[...ft.querySelectorAll('video')];let k=0,cur=0,on=false,tm=0;
 const show=i=>{const [f,n]=R[i%R.length],a=vs[cur],b=vs[1-cur];b.poster='r-'+f+'.jpg';b.src='r-'+f+'.mp4';b.play().catch(()=>{});b.classList.remove('off');a.classList.add('off');cur=1-cur;nm.textContent=n.toUpperCase()};
 vs[1].classList.add('off');
