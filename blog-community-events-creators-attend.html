@@ -309,7 +309,8 @@ const hash=(e,t)=>{let n=Math.imul(e,374761393)+Math.imul(t,668265263);n=Math.im
 const pct=(v,d)=>{const m=/(-?[\d.]+)%/.exec(v||'');return m?parseFloat(m[1]):d};
 function dither(box,o){
   o=Object.assign({brush:95,dot:4,fade:.6,dark:'#030109',light:'#ffffff',through:true},o||{});
-  const img=box.querySelector('img');if(!img)return;
+  const img=box.querySelector('video')||box.querySelector('img');if(!img)return;const isV=img.tagName==='VIDEO',G=o.gain||1,L=o.lift||0;
+  const nw=()=>isV?img.videoWidth:img.naturalWidth,nh=()=>isV?img.videoHeight:img.naturalHeight;
   if(getComputedStyle(box).position==='static')box.style.position='relative';
   const cv=document.createElement('canvas');cv.setAttribute('aria-hidden','true');
   Object.assign(cv.style,{position:'absolute',inset:'0',width:'100%',height:'100%',pointerEvents:'none'});
@@ -317,22 +318,24 @@ function dither(box,o){
   if(mk&&mk!=='none'){cv.style.webkitMaskImage=mk;cv.style.maskImage=mk}
   img.insertAdjacentElement('afterend',cv);
   let S={},raf=0,last=0,prev=null;
-  const build=()=>{const w=box.clientWidth,h=box.clientHeight;if(!w||!h||!img.naturalWidth)return;
-    const f=Math.max(2,Math.round(o.dot)),cols=Math.ceil(w/f),rows=Math.ceil(h/f),dpr=Math.min(W.devicePixelRatio||1,2,Math.sqrt(MAXPX/(w*h)));
-    const ctx=cv.getContext('2d');if(!ctx)return;const lum=new Float32Array(cols*rows).fill(.5);
-    try{const c=document.createElement('canvas');c.width=cols;c.height=rows;const g=c.getContext('2d');
-      /* draw the image where it actually sits inside the box, honouring object-fit cover and object-position */
-      const br=box.getBoundingClientRect(),ir=img.getBoundingClientRect(),s=getComputedStyle(img),pos=(s.objectPosition||'50% 50%').split(' ');
-      const iw=img.naturalWidth,ih=img.naturalHeight,bw=ir.width,bh=ir.height,sc=Math.max(bw/iw,bh/ih),dw=iw*sc,dh=ih*sc;
+  let sc2=null,sg=null;
+  /* sample the picture (or the current video frame) where it actually sits inside the box, honouring object-fit cover and object-position */
+  const sample=()=>{if(!S.lum||!nw())return;try{if(!sc2){sc2=document.createElement('canvas');sg=sc2.getContext('2d',{willReadFrequently:true})}
+      sc2.width=S.cols;sc2.height=S.rows;const f=S.cell;
+      const br=box.getBoundingClientRect(),ir=img.getBoundingClientRect(),st=getComputedStyle(img),pos=(st.objectPosition||'50% 50%').split(' ');
+      const iw=nw(),ih=nh(),bw=ir.width,bh=ir.height,sc=Math.max(bw/iw,bh/ih),dw=iw*sc,dh=ih*sc;
       const ox=(bw-dw)*pct(pos[0],50)/100,oy=(bh-dh)*pct(pos[1],50)/100;
-      g.drawImage(img,0,0,iw,ih,(ir.left-br.left+ox)/f,(ir.top-br.top+oy)/f,dw/f,dh/f);
-      const d=g.getImageData(0,0,cols,rows).data;for(let e=0;e<cols*rows;e++)lum[e]=d[e*4+3]<40?-1:(.2126*d[e*4]+.7152*d[e*4+1]+.0722*d[e*4+2])/255}catch(_){}
-    S={w,h,cell:f,cols,rows,lum,field:new Float32Array(cols*rows),ctx,dpr,alloc:false}};
+      sg.clearRect(0,0,S.cols,S.rows);sg.drawImage(img,0,0,iw,ih,(ir.left-br.left+ox)/f,(ir.top-br.top+oy)/f,dw/f,dh/f);
+      const d=sg.getImageData(0,0,S.cols,S.rows).data,lum=S.lum;for(let e=0;e<S.cols*S.rows;e++)lum[e]=d[e*4+3]<40?-1:Math.min(1,(.2126*d[e*4]+.7152*d[e*4+1]+.0722*d[e*4+2])/255*G+L)}catch(_){}};
+  const build=()=>{const w=box.clientWidth,h=box.clientHeight;if(!w||!h||!nw())return;
+    const f=Math.max(2,Math.round(o.dot)),cols=Math.ceil(w/f),rows=Math.ceil(h/f),dpr=Math.min(W.devicePixelRatio||1,2,Math.sqrt(MAXPX/(w*h)));
+    const ctx=cv.getContext('2d');if(!ctx)return;
+    S={w,h,cell:f,cols,rows,lum:new Float32Array(cols*rows).fill(.5),field:new Float32Array(cols*rows),ctx,dpr,alloc:false};sample()};
   const alloc=()=>{if(S.ctx&&!S.alloc){cv.width=Math.max(1,Math.round(S.w*S.dpr));cv.height=Math.max(1,Math.round(S.h*S.dpr));S.ctx.setTransform(S.dpr,0,0,S.dpr,0,0);S.ctx.clearRect(0,0,S.w,S.h);S.alloc=true}};
   const stamp=(x,y,r,a)=>{if(!S.field||r<=0)return;const x0=Math.max(0,Math.floor((x-r)/S.cell)),x1=Math.min(S.cols-1,Math.ceil((x+r)/S.cell)),y0=Math.max(0,Math.floor((y-r)/S.cell)),y1=Math.min(S.rows-1,Math.ceil((y+r)/S.cell));
     for(let j=y0;j<=y1;j++)for(let i=x0;i<=x1;i++){const dx=(i+.5)*S.cell-x,dy=(j+.5)*S.cell-y,q=(dx*dx+dy*dy)/(r*r);if(q>=1)continue;const k=j*S.cols+i;S.field[k]=Math.min(1.4,S.field[k]+(1-q)*a)}};
   const brush=(x,y,k=1)=>{const r=o.brush/2*k;stamp(x,y,r*.7,.5);for(let n=0;n<3;n++){const t=Math.random()*Math.PI*2,d=r*(.25+Math.random()*.5);stamp(x+Math.cos(t)*d,y+Math.sin(t)*d,r*(.15+Math.random()*.3),.42)}};
-  const tick=now=>{if(!S.field){raf=0;return}alloc();const dt=last?Math.min(.05,(now-last)/1e3):.016;last=now;const decay=Math.exp(-dt/Math.max(.05,o.fade*.45));
+  const tick=now=>{if(!S.field){raf=0;return}alloc();if(isV)sample();const dt=last?Math.min(.05,(now-last)/1e3):.016;last=now;const decay=Math.exp(-dt/Math.max(.05,o.fade*.45));
     const{ctx,cols,rows,cell,lum,field}=S;ctx.clearRect(0,0,S.w,S.h);let live=false;
     for(let j=0;j<rows;j++)for(let i=0;i<cols;i++){const k=j*cols+i;let v=field[k];if(v<.004){field[k]=0;continue}v*=decay;field[k]=v;live=true;
       if(v<hash(i,j)*.6+.1||lum[k]<0)continue;ctx.fillStyle=lum[k]>BAYER[(j&3)*4+(i&3)]?o.light:o.dark;ctx.fillRect(i*cell,j*cell,cell,cell)}
@@ -344,8 +347,9 @@ function dither(box,o){
   const isMouse=e=>!e.pointerType||e.pointerType==='mouse';
   if(o.through)W.addEventListener('pointermove',e=>{if(!isMouse(e))return;const r=box.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom){prev=null;return}hit(e.clientX,e.clientY,r)},{passive:true});
   else{box.addEventListener('pointermove',e=>{if(isMouse(e))hit(e.clientX,e.clientY,box.getBoundingClientRect())});box.addEventListener('pointerleave',()=>prev=null)}
-  const go=()=>{build()};if(img.complete&&img.naturalWidth)go();else img.addEventListener('load',go,{once:true});
-  new ResizeObserver(()=>{if(img.complete&&img.naturalWidth)go()}).observe(box);
+  const ready=()=>isV?img.readyState>=2:(img.complete&&img.naturalWidth);
+  const go=()=>{build()};if(ready())go();else img.addEventListener(isV?'loadeddata':'load',go,{once:true});
+  new ResizeObserver(()=>{if(ready())go()}).observe(box);
 }
 
 /* ---------- wave: a soft liquid wobble with an RGB split while the cursor is over a photo ---------- */
@@ -393,7 +397,7 @@ function wave(box,o){
 W.cmhFx={dither,wave};
 const css=document.createElement('style');css.textContent='.wv>img,.wv>canvas,.wv:hover>*{transform:none!important}';document.head.appendChild(css);
 const q=(s,f,o)=>document.querySelectorAll(s).forEach(el=>f(el,o));
-q('.about figure',dither,{through:true});q('.stage .pin',dither,{through:true});q('.mile .pic',dither,{through:true});
+q('#heroBg',dither,{through:true,gain:2.6,lift:.12});q('.about figure',dither,{through:true});q('.stage .pin',dither,{through:true});q('.mile .pic',dither,{through:true});
 q('.tile .ph',wave);q('.post .ph',wave);q('.bcard .m',wave);
 })();
 </script>
