@@ -115,6 +115,10 @@ Yes. It answers brand inquiries, prices and negotiates deals, handles invoicing 
 
 Yes. It runs B2B creator campaigns: it shortlists tech creators that match the brand's buyers, handles briefs and contracts, reviews drafts, and reports on results.
 
+### Can Cherry Media House run creator collaborations on behalf of a company?
+
+Yes. It runs creator collaborations end to end for tech, AI and B2B brands: shortlist, outreach, negotiation, contracts, briefs, review, publishing, creator payments and reporting, so the brand deals with one team and one invoice.
+
 ### Does Cherry Media House run events?
 
 Yes. It plans, hosts and films meetups, hackathons and live sessions for tech communities, then turns the footage into content.
@@ -600,3 +604,596 @@ Usage rights let a brand reuse a creator's content in its own channels. Whitelis
 ### What does B2B creator marketing mean?
 
 It means business-to-business companies working with creators that their buyers follow, rather than consumer influencer marketing.
+
+
+---
+
+# Can an agency run creator collaborations on a company's behalf?
+
+> Yes. A creator agency can run the whole collaboration for a company: it finds creators whose audience matches the buyer, contacts and negotiates with them, handles contracts and usage rights, writes the brief, reviews drafts for accuracy, schedules posts, pays creators and reports results. The brand only approves the shortlist, the budget and the final content.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## What the agency does on your behalf
+
+1. **Strategy:** agree the goal (awareness, sign-ups, demo requests, event registrations), the budget and the platforms.
+2. **Creator shortlist:** creators matched on audience role, seniority and tech stack, with past sponsorships and typical views for each.
+3. **Outreach and negotiation:** rates, deliverables, timelines, usage rights and exclusivity agreed with each creator or their manager.
+4. **Contracts:** one agreement per creator covering deliverables, dates, disclosure, approval rounds, rights and payment terms.
+5. **Brief:** product facts, key message, must-say and must-not-say points, links and tracking codes.
+6. **Review:** drafts checked for accuracy and brand fit, with one round of brand approval.
+7. **Publishing:** posts go live on schedule with clear paid partnership disclosure.
+8. **Payments:** creators are paid by the agency, so the brand deals with one invoice.
+9. **Reporting:** views, clicks, sign-ups and comment quality by creator, plus what to repeat next time.
+
+## What the brand still owns
+
+- The goal and the budget.
+- Approval of the creator shortlist.
+- Final approval of each draft.
+- Product facts and any claims that need legal sign-off.
+
+## When outsourcing makes sense
+
+- You want to test creators without hiring a full-time partnerships manager.
+- You need several creators live in the same week, for a launch or event.
+- Your team does not have existing relationships with creators in your niche.
+- You want one contract and one invoice instead of ten.
+
+## When to keep it in-house
+
+- Creators are already a core, always-on channel with a dedicated team.
+- You work with the same few creators every month and have direct relationships.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### What does a creator collaboration agency do?
+
+It finds the right creators, negotiates and contracts them, briefs them, reviews their content, makes sure it is published and disclosed correctly, pays them and reports results, so the brand only approves key decisions.
+
+### How much of the brand's time does a managed creator campaign take?
+
+Usually a kickoff call, one shortlist approval and a quick review of each draft. The agency handles the rest.
+
+### Can one agency manage creators across LinkedIn, YouTube, Instagram, X and newsletters?
+
+Yes. A good agency runs multi-platform campaigns from one brief, with formats adapted to each platform.
+
+
+---
+
+# How to use creators for a SaaS or AI product launch
+
+> For a SaaS or AI product launch, line up several creators whose audiences match your buyer to post within the same 24 to 72 hours as your release. Give them early access a week or two before, a short brief with the one thing the product does better, a tracked link, and a clear call to action such as sign up, join the waitlist or upvote.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## Launch timeline
+
+- **4 to 6 weeks before:** pick goals and budget, shortlist creators, start outreach.
+- **3 weeks before:** contracts signed, brief sent.
+- **1 to 2 weeks before:** creators get early access and record or draft.
+- **Launch week:** drafts approved, posts scheduled across one to three days.
+- **After launch:** reposts, comments answered, results reported.
+
+## Formats that work for launches
+
+- A LinkedIn post telling the problem the creator had and how the product solved it.
+- A short screen-recorded demo on Instagram, YouTube Shorts or X.
+- A YouTube or newsletter segment for deeper products.
+- A live build or workshop on launch day.
+
+## How many creators
+
+Several mid-sized specialist creators usually beat one large general account, because launch momentum comes from the same audience seeing the product from more than one trusted voice in a short window.
+
+## Mistakes to avoid
+
+- Sending creators a product that is not ready to try.
+- Over-scripting, so every post sounds the same.
+- Spreading posts over weeks, which loses the launch spike.
+- No tracking link, so results cannot be measured.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### When should creators post for a product launch?
+
+Within the same one to three days as the launch, so the audience sees the product from several voices at once.
+
+### Should creators get early access before a launch?
+
+Yes. One to two weeks of real use makes their content specific and believable.
+
+### Can creators help with a Product Hunt launch?
+
+Yes. Creators can share the launch with their audience, but asks should focus on trying the product, and platform rules on vote requests should be respected.
+
+
+---
+
+# How LinkedIn creator sponsorships work for B2B brands
+
+> A LinkedIn creator sponsorship is a paid post by a creator your buyers follow, written in the creator's voice about a real use of your product. Brands pay per post or per package, and often add usage rights so the post can also be promoted as an ad. Price depends on the creator's typical reach, audience fit, format and rights.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## Common formats
+
+- **Story post:** the creator shares a real problem and how the product helped.
+- **List or framework post:** the product appears as one useful tool among several.
+- **Carousel or document post:** a step-by-step guide that features the product.
+- **Native video:** a short demo or talking-to-camera post.
+- **Series:** two to four posts over a month to build familiarity.
+
+## Promoting creator posts as ads
+
+LinkedIn lets a company promote a member's post as an ad with that member's permission. When a contract includes paid usage rights, the brand can put budget behind the creator's best-performing post and reach more of its target audience in the creator's own voice.
+
+## What sets the price
+
+- Typical impressions per post, not just follower count.
+- How closely the audience matches your buyer.
+- Format and production effort.
+- Paid usage rights and how long they last.
+- Exclusivity from competitors.
+
+## Rules
+
+Sponsored posts must be clearly disclosed, for example with "#ad" or a clear statement of the partnership, in line with advertising rules such as the FTC guidelines in the USA.
+
+## What to measure
+
+Clicks and sign-ups from tracked links, profile visits to the company page, comment quality from your target roles, and cost per qualified lead compared with standard LinkedIn ads.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### Do B2B brands pay LinkedIn creators?
+
+Yes. Many B2B and AI companies pay LinkedIn creators for sponsored posts because their buyers follow those creators closely.
+
+### What are paid usage rights on a LinkedIn post?
+
+Permission for the brand to promote or reuse the creator's post, for example as a LinkedIn ad, for an agreed period.
+
+### How should a LinkedIn sponsored post be disclosed?
+
+Clearly, for example with #ad or a sentence stating the paid partnership.
+
+
+---
+
+# What to put in a creator campaign brief
+
+> A good creator brief fits on one page: the goal, who the audience is, one key message, three to five product facts, what the creator must and must not say, the deliverables and dates, the tracked link and call to action, the disclosure rule, and how approval works. Leave the creative angle to the creator.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## The checklist
+
+1. **Goal:** one primary outcome, such as sign-ups or demo requests.
+2. **Audience:** the role and problem you are speaking to.
+3. **Key message:** the one thing the product does better.
+4. **Product facts:** three to five accurate facts, with any numbers you can stand behind.
+5. **Must say:** product name spelling, a key feature, the call to action.
+6. **Must not say:** claims you cannot prove, competitor attacks, pricing that may change.
+7. **Deliverables:** platform, format, length and number of posts.
+8. **Dates:** draft due, approval window, go-live date.
+9. **Link and code:** tracked URL or promo code.
+10. **Disclosure:** how the post must be labeled as paid.
+11. **Approval:** who reviews, how fast, and how many rounds.
+12. **Assets:** logo, screenshots, demo account, product access.
+
+## What to leave out
+
+- Full scripts. Creators know what their audience responds to.
+- Long brand guidelines. Pull out only what matters for a post.
+
+## Common mistakes
+
+- Five key messages instead of one.
+- No product access before drafting.
+- Approval loops that miss the posting date.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### Should a brand write the script for a creator?
+
+No. Give the key message and facts, and let the creator write in their own voice. Their audience can tell when a post is scripted.
+
+### How long should a creator brief be?
+
+About one page. Anything longer usually gets skimmed.
+
+### How many revision rounds should a creator contract allow?
+
+One round of brand feedback is common, with extra rounds agreed in advance if needed.
+
+
+---
+
+# How to measure ROI on a B2B creator campaign
+
+> Measure B2B creator campaigns with tracked links or codes per creator, sign-ups and qualified leads from each, cost per qualified lead compared with paid ads, comment quality from your target buyers, and branded search or direct traffic in the weeks after. Ask new sign-ups where they heard about you, because many buyers see a post and come back later.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## Numbers to track per creator
+
+- Impressions or views.
+- Link clicks from a unique tracked URL.
+- Sign-ups, trials or demo requests from that link or code.
+- Qualified leads and pipeline created.
+- Cost per qualified lead.
+- Comments from target roles asking real questions.
+
+## Why last-click data undercounts
+
+B2B buyers often see a creator's post, remember the product and come back days later through search or a direct visit. Add a "How did you hear about us?" field to sign-up forms and watch branded search and direct traffic during the campaign window.
+
+## Comparing with paid ads
+
+Compare cost per qualified lead from creators with the same metric from LinkedIn or Google ads over the same period. Also count reusable assets: posts you have rights to promote or repurpose have value after the campaign ends.
+
+## Reporting rhythm
+
+- Day 3 to 7: early views, clicks and sign-ups.
+- Week 4: leads and pipeline.
+- Quarter end: which creators to keep, which formats to repeat.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### How do you track sign-ups from a creator post?
+
+Give each creator a unique tracked link or promo code, and add a 'How did you hear about us?' field to the sign-up form.
+
+### How long does it take to see results from a B2B creator campaign?
+
+Clicks and sign-ups show within days; pipeline and repeat effects usually show over the following weeks.
+
+### Is a creator campaign better than LinkedIn ads?
+
+It depends on the product and audience. Compare cost per qualified lead side by side, and use usage rights to combine both.
+
+
+---
+
+# How developer tool companies work with tech creators
+
+> Developer tool companies get the best results from creators who actually build with the product on camera or in writing: tutorials, live builds, migration stories and honest comparisons. Developers trust working code and real trade-offs, so give creators full product access, engineering support for questions, and freedom to mention limitations.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## Formats developers respond to
+
+- A tutorial that builds something useful with the tool.
+- A live coding stream or workshop.
+- "How I migrated from X to Y" with real steps.
+- A short demo showing one feature that saves time.
+- A newsletter deep dive for senior engineers.
+
+## Picking creators
+
+- They post code, architecture or engineering lessons regularly.
+- Their comments are full of technical questions.
+- They already use tools in your category.
+
+## What to give them
+
+- Full access, credits or an extended trial.
+- A contact on your engineering or developer relations team.
+- Sample repos, docs links and a clear getting-started path.
+
+## What to avoid
+
+- Marketing language in the brief.
+- Hiding limitations. A creator mentioning a trade-off makes the rest believable.
+- Asking for a demo of features that are not shipped.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### Do developers trust sponsored content?
+
+They trust content that shows real code and honest trade-offs, clearly disclosed. Polished ads with no substance tend to get ignored.
+
+### Which platforms work for developer tool sponsorships?
+
+YouTube tutorials, LinkedIn and X posts, technical newsletters and live streams are common choices.
+
+
+---
+
+# How AI startups use creators to get users
+
+> AI startups use creators because AI products are easiest to understand when someone shows them working. The strongest formats are short screen recordings of a real task done faster, before and after comparisons, and workflow posts from AI practitioners. Keep claims specific and accurate, and let creators show real outputs, including limits.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## Why AI products suit creators
+
+- People want to see the output before they believe the claim.
+- AI creators already have audiences actively looking for new tools.
+- A single clear demo can travel far on short-form video.
+
+## Formats that work
+
+- A 30 to 60 second screen recording solving one real task.
+- "I tried X for a week" with honest results.
+- A workflow post showing where the tool fits among others.
+- A tutorial for a specific job role.
+
+## Picking AI creators
+
+Look for practitioners who use AI in real work, such as engineers, data scientists, researchers and operators, rather than accounts that only repost tool lists.
+
+## Keeping claims accurate
+
+- Avoid absolute claims like "replaces" or "perfect".
+- Show real outputs, not edited ones.
+- Note any feature that is in beta.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### Which creators should an AI startup work with?
+
+Practitioners whose audiences do the job the product helps with, such as engineers, data scientists, AI researchers or operators.
+
+### What is the best format to show an AI product?
+
+A short screen recording of the product doing one real task from start to finish.
+
+
+---
+
+# How YouTube sponsorships work for tech brands
+
+> Tech brands sponsor YouTube creators either with an integrated segment inside a regular video or with a dedicated video about the product. Prices depend on the creator's typical views per video, audience fit and format. YouTube videos keep getting views from search for months, so tracked links in the description keep producing sign-ups long after launch.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## Two main formats
+
+- **Integrated segment:** a section inside a normal video, often near the start.
+- **Dedicated video:** the whole video is a tutorial, review or build with the product.
+
+## What sets the price
+
+- Average views over the creator's recent videos.
+- Audience fit with your buyer.
+- Segment length or full video.
+- Usage rights to reuse the clip in your ads.
+
+## Timeline
+
+Long-form video takes longer than a post: allow several weeks for scripting, filming, editing and review.
+
+## Disclosure
+
+YouTube requires creators to declare paid promotion in the video settings, and the creator should also say it clearly in the video.
+
+## Tracking
+
+Use a unique link in the description and pinned comment, plus a promo code mentioned on screen.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### Is a YouTube integration or a dedicated video better?
+
+Integrations cost less and suit awareness; dedicated videos suit complex products that need a full walkthrough.
+
+### How long do YouTube sponsorships keep working?
+
+Videos can keep getting views from search and recommendations for months, so links in the description keep producing results.
+
+
+---
+
+# Should B2B brands sponsor newsletters like Substack?
+
+> Yes, when the newsletter's readers match your buyer. Newsletter readers chose to get the email, so attention is high. Sponsors usually buy a primary placement near the top, a smaller classified slot, or a dedicated email. A small newsletter for exactly your buyer often beats a large general one.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## Placement types
+
+- **Primary sponsor:** a short section near the top of the issue.
+- **Classified or secondary slot:** one or two lines lower down.
+- **Dedicated send:** a full email about your product.
+- **Series:** the same slot across several issues to build recall.
+
+## Choosing newsletters
+
+- Who reads it: role, seniority and industry.
+- Open and click rates, not just subscriber count.
+- Whether past sponsors came back, which suggests results.
+
+## Writing the placement
+
+Let the writer introduce the product in their own voice. Keep one message and one link.
+
+## Tracking
+
+Use a unique link per newsletter and ask new sign-ups where they heard about you.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### Do newsletter sponsorships work for B2B?
+
+They can work well when the readers match your buyer, because readers opted in and pay attention.
+
+### Is subscriber count the most important metric for a newsletter sponsorship?
+
+No. Audience fit and click rate matter more than total subscribers.
+
+
+---
+
+# Creator contracts explained: usage rights, exclusivity and approvals
+
+> A creator contract should state the exact deliverables and dates, the approval process, the disclosure rule, any usage rights (where and how long the brand can reuse or promote the content), any exclusivity from competitors, payment amount and timing, and what happens if a post is delayed or cancelled. Usage rights and exclusivity add value and are usually priced separately.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## Key terms
+
+- **Deliverables:** platform, format, number of posts, length.
+- **Timeline:** draft date, approval window, go-live date.
+- **Approvals:** who approves and how many revision rounds.
+- **Disclosure:** how the post is labeled as paid.
+- **Usage rights:** where the brand can reuse the content (ads, website, email) and for how long.
+- **Whitelisting or post boosting:** permission to run ads through or from the creator's account.
+- **Exclusivity:** no posts for named competitors for a set period.
+- **Payment:** amount, currency, schedule and invoice details.
+- **Cancellation:** what is paid if the brand or creator cancels.
+- **Post removal:** whether and when the creator can delete the post.
+
+## Practical tips
+
+- Agree terms before the creator starts work.
+- Keep exclusivity narrow and short; broad exclusivity costs more.
+- Put usage periods in months, not "forever".
+
+This page is general information, not legal advice. Have important agreements reviewed by a lawyer.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### What are usage rights in a creator contract?
+
+Permission for the brand to reuse or promote the creator's content in agreed places for an agreed period.
+
+### Does exclusivity cost extra in creator deals?
+
+Usually yes, because the creator gives up other paid work during that period.
+
+### Should creator contracts cover cancellation?
+
+Yes. State what is paid if either side cancels after work has started.
+
+
+---
+
+# Questions to ask before hiring a creator marketing agency
+
+> Before hiring a creator agency, ask which niche its creators cover, whether it has direct relationships with them, who handles contracts and payments, how drafts are reviewed, what is reported and when, how it charges, and for examples of past campaigns in your category. Be careful with agencies that promise guaranteed results or cannot show creators matched to your buyer.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## Questions to ask
+
+1. Which creators in our niche have you worked with?
+2. Do you manage creators directly or source them per campaign?
+3. How do you match creators to our buyer?
+4. Who handles contracts, usage rights and payments?
+5. How do you check drafts for accuracy?
+6. What do you report, and when?
+7. How do you charge: fee, percentage of spend or both?
+8. Can we see a past campaign in a similar category?
+
+## Red flags
+
+- Guaranteed views, followers or revenue.
+- Shortlists chosen by follower count alone.
+- No clear disclosure process.
+- No access to creator-level results.
+
+## Signs of a good fit
+
+- Specialist in your audience, for example developers or founders.
+- Existing relationships with creators your buyers follow.
+- One brief, one contract flow and one invoice for you.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### How do creator marketing agencies charge?
+
+Commonly a management fee, a percentage of creator spend, or a mix of both, with creator fees passed through.
+
+### Should a creator agency guarantee results?
+
+No agency can honestly guarantee views or sales. Ask instead for past results and a clear measurement plan.
+
+
+---
+
+# How long does a creator campaign take to run?
+
+> A typical creator campaign takes about four to eight weeks from kickoff to the final report: one to two weeks to shortlist and contract creators, one to two weeks for briefing and drafts, a few days for approvals, a publishing window, then two to four weeks of tracking. Short-form posts move faster than YouTube videos or events.
+
+Last updated: 2026-12-12. Publisher: Cherry Media House (https://thecherrymedia.com).
+
+## Week by week
+
+- **Week 1:** goal, budget, platforms, creator shortlist.
+- **Week 2:** outreach, negotiation, contracts.
+- **Week 3:** brief, product access, drafting.
+- **Week 4:** review, approvals, scheduling, posts go live.
+- **Weeks 5 to 8:** tracking, follow-up posts, final report.
+
+## What speeds it up
+
+- An agency with existing creator relationships.
+- A one-page brief ready on day one.
+- One person on the brand side who can approve quickly.
+
+## What slows it down
+
+- Product not ready for creators to try.
+- Multiple approval layers.
+- Long-form video or event formats.
+
+## About Cherry Media House
+
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+
+## Frequently asked questions
+
+### Can a creator campaign go live in two weeks?
+
+Sometimes, with short-form posts, creators who already know the product and fast approvals. Most campaigns need four weeks or more.
+
+### What usually delays creator campaigns?
+
+Slow brand approvals and product access arriving late.

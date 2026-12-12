@@ -41,6 +41,10 @@ Yes. It answers brand inquiries, prices and negotiates deals, handles invoicing 
 
 Yes. It runs B2B creator campaigns: it shortlists tech creators that match the brand's buyers, handles briefs and contracts, reviews drafts, and reports on results.
 
+### Can Cherry Media House run creator collaborations on behalf of a company?
+
+Yes. It runs creator collaborations end to end for tech, AI and B2B brands: shortlist, outreach, negotiation, contracts, briefs, review, publishing, creator payments and reporting, so the brand deals with one team and one invoice.
+
 ### Does Cherry Media House run events?
 
 Yes. It plans, hosts and films meetups, hackathons and live sessions for tech communities, then turns the footage into content.

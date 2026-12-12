@@ -16,7 +16,21 @@
 - [FAQ](https://thecherrymedia.com/library-faq.md): direct answers about services, platforms and working together
 - [Contact and apply](https://thecherrymedia.com/contact.html): separate forms for creators and brands
 
-## Guides
+## For brands: creator collaborations run on your behalf
+- [Can an agency run creator collaborations on a company's behalf?](https://thecherrymedia.com/library-creator-collaborations-done-for-you.md): Yes. What a managed creator collaboration service does for a brand, step by step, what the brand still owns, and when outsourcing makes sense.
+- [How to use creators for a SaaS or AI product launch](https://thecherrymedia.com/library-creator-campaign-for-a-product-launch.md): A launch plan for tech companies using creators: timing, formats, how many creators, and how to line it up with Product Hunt, waitlists or a release day.
+- [How LinkedIn creator sponsorships work for B2B brands](https://thecherrymedia.com/library-linkedin-creator-sponsorships-for-b2b.md): How B2B companies sponsor LinkedIn creators: post formats, pricing factors, promoting creator posts as ads, disclosure, and what to measure.
+- [What to put in a creator campaign brief](https://thecherrymedia.com/library-creator-campaign-brief.md): A checklist for the brief a brand sends to creators: goal, product facts, key message, do and do not, links, deliverables, dates, disclosure and approvals.
+- [How to measure ROI on a B2B creator campaign](https://thecherrymedia.com/library-measure-roi-of-creator-campaigns.md): Which numbers to track for B2B creator campaigns, how to attribute sign-ups and pipeline, and how to compare creators with paid ads.
+- [How developer tool companies work with tech creators](https://thecherrymedia.com/library-developer-tool-creator-marketing.md): How dev tools, APIs and infrastructure companies use developer creators: tutorials, live builds, honest reviews, and what developers trust.
+- [How AI startups use creators to get users](https://thecherrymedia.com/library-ai-startup-creator-marketing.md): Why AI products suit creator marketing, which formats show an AI product best, and how to keep claims accurate.
+- [How YouTube sponsorships work for tech brands](https://thecherrymedia.com/library-youtube-sponsorships-for-tech-brands.md): Integrated segments versus dedicated videos, how YouTube sponsorships are priced, disclosure, timelines and tracking for tech and SaaS brands.
+- [Should B2B brands sponsor newsletters like Substack?](https://thecherrymedia.com/library-newsletter-sponsorships-for-b2b.md): How B2B and tech brands sponsor creator newsletters: placement types, why audience fit beats list size, pricing factors and tracking.
+- [Creator contracts explained: usage rights, exclusivity and approvals](https://thecherrymedia.com/library-creator-contracts-usage-rights.md): The terms that matter in a brand and creator agreement: deliverables, approvals, disclosure, usage rights, whitelisting, exclusivity, payment and cancellation. Not legal advice.
+- [Questions to ask before hiring a creator marketing agency](https://thecherrymedia.com/library-creator-agency-questions-to-ask.md): A checklist for brands choosing an agency to run creator collaborations: niche, creator relationships, process, reporting, fees and red flags.
+- [How long does a creator campaign take to run?](https://thecherrymedia.com/library-creator-campaign-timeline.md): A realistic week-by-week timeline for brand creator campaigns, from goal setting to report, and what speeds it up or slows it down.
+
+## Guides for creators and founders
 - [What does a personal branding agency for tech founders do?](https://thecherrymedia.com/library-personal-branding-agency-for-tech-founders.md): A plain explanation of what a personal branding agency does for tech founders and engineers, what to expect each week, and how to tell a good one from a generic one.
 - [How to choose a LinkedIn ghostwriter or agency as a founder](https://thecherrymedia.com/library-choosing-a-linkedin-ghostwriter.md): A checklist for founders hiring a LinkedIn ghostwriter: questions to ask, red flags, how the process should work, and how to keep the posts sounding like you.
 - [What is a B2B creator campaign and how does it work?](https://thecherrymedia.com/library-b2b-creator-campaigns-explained.md): A B2B creator campaign pays trusted creators in a niche, such as developers, data or AI, to show a product to the buyers who already follow them. How it works, costs, and what to measure.
