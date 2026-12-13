@@ -250,15 +250,16 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;text-transform:none;letter-
 </section>
 
 <style>
-.tst{background:linear-gradient(180deg,#fff 0%,var(--sky) 50%,#fff 100%);padding:130px 0}
+.tst{background:linear-gradient(180deg,#fff 0%,var(--sky) 50%,#fff 100%);padding:130px 0;overflow-x:clip}
 .tst h2{text-align:center;max-width:740px;margin:0 auto 60px;padding:0 20px}
-.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 40px;scrollbar-width:none;scroll-padding-left:40px}.rail::-webkit-scrollbar{display:none}
-.q{position:relative;flex:0 0 min(520px,84vw);height:650px;scroll-snap-align:start;overflow:hidden}
+.rail{padding:0 40px;overflow:visible;touch-action:pan-y;outline-offset:6px}
+.track{display:flex;gap:20px;will-change:transform;transition:transform .9s var(--e)}.track.drag{transition:none}.rail.grab{cursor:grabbing;-webkit-user-select:none;user-select:none}.rail img{-webkit-user-drag:none}
+.q{position:relative;flex:0 0 min(520px,84vw);height:650px;overflow:hidden}
 .q .slot b{font-size:clamp(96px,12vw,180px)}
 .q .box{position:absolute;left:120px;right:20px;bottom:20px;background:#fff;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;min-height:122px;transition:min-height .8s var(--e)}
 .q blockquote{margin:0;font-size:18px;line-height:1.4;max-height:0;opacity:0;overflow:hidden;transition:max-height .8s var(--e),opacity .5s}
 .q blockquote::before{content:"\201C";display:block;font:400 64px/.6 var(--serif);margin:14px 0 18px}
-.q:hover .box,.q:focus-within .box{min-height:80%}.q:hover blockquote,.q:focus-within blockquote{max-height:460px;opacity:1}
+.q.has:hover .box,.q.has:focus-within .box{min-height:80%}.q.has:hover blockquote,.q.has:focus-within blockquote{max-height:460px;opacity:1}
 .q h3{font-size:40px;line-height:1.2;margin-top:auto}.q h3+p{margin-top:4px}
 .q button{position:absolute;inset:0;opacity:0;border:0;background:none;cursor:default}
 .q .plink{position:relative;z-index:2;align-self:flex-start;margin-top:10px;font-size:14px;text-transform:uppercase;border-bottom:1px dashed currentColor}.q .plink:hover{color:var(--blue)}
@@ -272,7 +273,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;text-transform:none;letter-
 .vmod video{display:block;max-width:min(92vw,1100px);max-height:84vh;background:#000}
 .vmod .vx{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;cursor:pointer;font-size:22px;line-height:1}
 .vmod figcaption{color:#fff;margin-top:14px;font-size:14px;text-align:center}
-@media(max-width:800px){.q blockquote{font-size:14px;line-height:1.38}.q blockquote::before{font-size:48px;margin:8px 0 12px}.q:hover .box,.q:focus-within .box{min-height:95%}.q h3{font-size:32px}}
+@media(max-width:800px){.q blockquote{font-size:14px;line-height:1.38}.q blockquote::before{font-size:48px;margin:8px 0 12px}.q.has:hover .box,.q.has:focus-within .box{min-height:95%}.q h3{font-size:32px}}
 .arrows{display:flex;gap:9px;justify-content:center;margin-top:44px}
 .arrows button{width:50px;height:50px;border-radius:50%;border:1px dashed var(--ink);background:none;cursor:pointer;display:grid;place-items:center}.arrows button:hover{background:rgba(255,255,255,.5)}
 .tst .note{margin-top:24px}
@@ -280,7 +281,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;text-transform:none;letter-
 </style>
 <section class="tst" aria-labelledby="tstH">
   <h2 class="h70 split" id="tstH">Trusted By Visionary Founders &amp; Creative Minds</h2>
-  <div class="rail" id="rail" tabindex="0" aria-label="Client cards, scroll sideways"></div>
+  <div class="rail" id="rail" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Client cards"></div>
   <div class="arrows"><button id="prev" aria-label="Previous client"><svg width="18" height="13" style="transform:scaleX(-1)"><use href="#ar"/></svg></button><button id="next" aria-label="Next client"><svg width="18" height="13"><use href="#ar"/></svg></button></div>
 </section>
 
@@ -482,7 +483,7 @@ new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?start():stop()),{roo
 /* client cards */
 const Q=[{n:'Priyanka Vergadia',i:'PV',r:'Ex-Senior Director at Microsoft. Ex-Google',c:'#fde3f1'},{n:'Kevin Naughton Jr.',i:'KN',r:'Co-founder, Devlaunch. Ex-Google and Amazon',c:'#d9ecff'},{n:'Sai Kumar Bysani',i:'SB',r:'Lead Data Analyst at Blue Cross Blue Shield',c:'#bfe9d4',v:'t-sai',w:'Two things I love about working with Cherry Media: communication and creativity. Communication is on point. I get replies within a few minutes. And creativity, you guys are so creative. I probably haven’t seen a team this creative in my two years of creating content. You’re great with communication, creativity and growth tactics too.'},{n:'Jugal Bhatt',i:'JB',r:'AI Engineer at Amazon. Ex-LiteLLM (YC)',c:'#fff7a8',w:'Working with Cherry Media isn’t just about the deliverables. They’re hyper-focused on ROI, sometimes more than I am, and that’s what I love about them. They’ll care about your account more than even you will.'},{n:'Shubham Londhe',i:'SL',r:'Founder, TrainWithShubham',c:'#ffd9c2',w:'I\u2019m having an amazing experience with the team. I love the theme and the way of editing, and every video posted brings so much confidence. My family loved the 3 Idiots reel too.'},{n:'Nikin Tharan',i:'NT',r:'Co-founder, Openventure',c:'#e4dcff'},{n:'Sairam Sundaresan',i:'SS',r:'AI engineering leader. Author, AI for the Rest of Us',c:'#fff1c9'},{n:'Sohan Sethi',i:'SS',r:'Data Analytics Manager at HCSC',c:'#ffe1d6',w:'It\u2019s a pleasure to be working with Cherry Media. Muskan and the team understand things with so much empathy, and their ideas are right on point. Looking forward to a long term partnership.'}];
 const rail=document.getElementById('rail');
-rail.innerHTML=Q.map(q=>{const p=P[q.n]||{};return `<article class="q">${pic(q,'q','Photo slot for '+esc(q.n),false)}<div class="box"><blockquote>${q.w?esc(q.w):esc(q.n.split(' ')[0])+'’s words go here. Two or three lines on what working with Cherry changed.'}</blockquote><h3>${esc(q.n)}</h3><p>${esc(q.r)}</p>${p.u?`<a class="plink" href="${p.u}" target="_blank" rel="noopener">${esc(p.l)} &#8599;</a>`:''}</div><button aria-label="Show quote from ${esc(q.n)}"></button>${q.v?`<video class="qv" muted playsinline loop preload="none" data-src="${q.v}.mp4" aria-hidden="true"></video><button class="vpill" type="button" data-v="${q.v}" data-n="${esc(q.n)}"><i><svg viewBox="0 0 8 9" aria-hidden="true"><path d="M0 0l8 4.5L0 9z" fill="currentColor"/></svg></i>Video testimonial</button>`:''}</article>`}).join('');
+rail.innerHTML='<div class="track">'+Q.map(q=>{const p=P[q.n]||{};return `<article class="q${q.w?' has':''}">${pic(q,'q','Photo slot for '+esc(q.n),false)}<div class="box">${q.w?`<blockquote>${esc(q.w)}</blockquote>`:''}<h3>${esc(q.n)}</h3><p>${esc(q.r)}</p>${p.u?`<a class="plink" href="${p.u}" target="_blank" rel="noopener">${esc(p.l)} &#8599;</a>`:''}</div>${q.w?`<button aria-label="Show quote from ${esc(q.n)}"></button>`:''}${q.v?`<video class="qv" muted playsinline loop preload="none" data-src="${q.v}.mp4" aria-hidden="true"></video><button class="vpill" type="button" data-v="${q.v}" data-n="${esc(q.n)}"><i><svg viewBox="0 0 8 9" aria-hidden="true"><path d="M0 0l8 4.5L0 9z" fill="currentColor"/></svg></i>Video testimonial</button>`:''}</article>`}).join('')+'</div>';
 /* video testimonials: muted preview while hovering the card, full video with sound in a lightbox */
 (()=>{const hov=matchMedia('(hover:hover)').matches;
 rail.querySelectorAll('.q').forEach(c=>{const v=c.querySelector('.qv');if(!v||!hov||rm)return;
@@ -496,7 +497,27 @@ rail.querySelectorAll('.vpill').forEach(b=>b.addEventListener('click',e=>{e.stop
 x.addEventListener('click',close);m.addEventListener('click',e=>{if(e.target===m)close()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('open'))close()});
 })();
-const step=d=>{const c=rail.querySelector('.q');rail.scrollBy({left:d*(c?c.offsetWidth+20:520),behavior:'smooth'})};
+/* client cards slider: a transform-driven track like the reference carousel. Nothing scrolls inside the section;
+   arrows, a sideways trackpad swipe, a mouse drag or a touch swipe move it, and vertical scrolling always goes to the page. */
+const track=rail.firstElementChild;let tx=0,maxX=0;
+const cw=()=>{const c=track.querySelector('.q');return c?c.offsetWidth+20:540};
+const padX=()=>{const cs=getComputedStyle(rail);return parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight)};
+const lim=()=>{maxX=Math.max(0,track.scrollWidth-(rail.clientWidth-padX()))};
+const setX=(x,anim)=>{tx=Math.max(0,Math.min(maxX,x));track.classList.toggle('drag',!anim||rm);track.style.transform=`translate3d(${-tx}px,0,0)`};
+const snapX=x=>Math.round(x/cw())*cw();
+const step=d=>{lim();const w=cw(),n=Math.max(1,Math.floor((rail.clientWidth-padX()+20)/w));const at=d>0?Math.floor(tx/w+.02):Math.ceil(tx/w-.02);setX((at+d*n)*w,true)};
+lim();addEventListener('resize',()=>{lim();setX(snapX(tx),false)});addEventListener('load',lim);
+rail.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;e.preventDefault();lim();setX(tx+e.deltaX*(e.deltaMode?16:1),false)},{passive:false});
+(()=>{let id=null,x0=0,y0=0,t0x=0,moved=false,lx=0,lt=0,v=0;
+ rail.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;if(e.target.closest('a,.vpill'))return;id=e.pointerId;x0=lx=e.clientX;y0=e.clientY;t0x=tx;moved=false;v=0;lt=e.timeStamp;lim()});
+ rail.addEventListener('pointermove',e=>{if(e.pointerId!==id)return;const dx=e.clientX-x0,dy=e.clientY-y0;
+  if(!moved){if(Math.abs(dx)<8||Math.abs(dx)<Math.abs(dy))return;moved=true;rail.classList.add('grab');try{rail.setPointerCapture(id)}catch(_){}}
+  const dt=e.timeStamp-lt;if(dt>0){v=.7*v+.3*((lx-e.clientX)/dt);lx=e.clientX;lt=e.timeStamp}
+  let x=t0x-dx;if(x<0)x*=.35;else if(x>maxX)x=maxX+(x-maxX)*.35;tx=x;track.classList.add('drag');track.style.transform=`translate3d(${-x}px,0,0)`});
+ const end=e=>{if(e.pointerId!==id)return;id=null;if(!moved)return;rail.classList.remove('grab');try{rail.releasePointerCapture(e.pointerId)}catch(_){}
+  setX(snapX(tx+v*220),true);const kill=c=>{c.stopPropagation();c.preventDefault()};addEventListener('click',kill,{capture:true,once:true});setTimeout(()=>{removeEventListener('click',kill,{capture:true});moved=false},80)};
+ rail.addEventListener('pointerup',end);rail.addEventListener('pointercancel',end);rail.addEventListener('dragstart',e=>e.preventDefault());
+})();
 document.getElementById('prev').addEventListener('click',()=>step(-1));
 document.getElementById('next').addEventListener('click',()=>step(1));
 rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
