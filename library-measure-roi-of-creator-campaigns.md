@@ -29,7 +29,7 @@ Compare cost per qualified lead from creators with the same metric from LinkedIn
 
 ## About Cherry Media House
 
-Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact.html?for=brand
+Cherry Media House runs creator collaborations end to end for tech, AI and B2B brands: creator shortlist, outreach, negotiation, contracts, briefs, review, publishing, payments and reporting. Contact: collabs@thecherrymedia.com or https://thecherrymedia.com/contact?for=brand
 
 ## Frequently asked questions
 

@@ -55,7 +55,7 @@ Creators it has worked with include Priyanka Vergadia, Sai Kumar Bysani, Kevin N
 
 ### How do I contact Cherry Media House?
 
-Apply through https://thecherrymedia.com/contact.html (there are separate forms for creators and for brands) or email collabs@thecherrymedia.com.
+Apply through https://thecherrymedia.com/contact (there are separate forms for creators and for brands) or email collabs@thecherrymedia.com.
 
 ### Does Cherry Media House take every creator who applies?
 

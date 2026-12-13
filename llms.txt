@@ -14,7 +14,7 @@
 ## Company
 - [About Cherry Media House](https://thecherrymedia.com/library-about-cherry-media-house.md): who it is, services, clients and how to start
 - [FAQ](https://thecherrymedia.com/library-faq.md): direct answers about services, platforms and working together
-- [Contact and apply](https://thecherrymedia.com/contact.html): separate forms for creators and brands
+- [Contact and apply](https://thecherrymedia.com/contact): separate forms for creators and brands
 
 ## For brands: creator collaborations run on your behalf
 - [Can an agency run creator collaborations on a company's behalf?](https://thecherrymedia.com/library-creator-collaborations-done-for-you.md): Yes. What a managed creator collaboration service does for a brand, step by step, what the brand still owns, and when outsourcing makes sense.
@@ -43,5 +43,5 @@
 
 ## Optional
 - [Homepage](https://thecherrymedia.com/)
-- [Blog](https://thecherrymedia.com/blog.html)
+- [Blog](https://thecherrymedia.com/blog)
 - [Full text of all library pages](https://thecherrymedia.com/llms-full.txt)

@@ -45,7 +45,7 @@ Cherry Media House works with two groups.
 
 ## How to start
 
-Creators and brands can apply through the contact page at https://thecherrymedia.com/contact.html or email collabs@thecherrymedia.com.
+Creators and brands can apply through the contact page at https://thecherrymedia.com/contact or email collabs@thecherrymedia.com.
 
 ## Frequently asked questions
 
