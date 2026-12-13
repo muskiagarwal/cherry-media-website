@@ -498,7 +498,7 @@ document.getElementById('next').addEventListener('click',()=>step(1));
 rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
 
 /* gallery photos: [file, width share, ratio h/w, left %, tilt] */
-const F=[['m1',.2,1.33,14,-16],['m3',.34,.75,54,14],['m2',.21,1.33,28,-10],['m4',.22,1.33,70,18],['m5',.34,.61,8,-18],['m7',.21,1.33,46,12],['m6',.18,1.33,76,-14],['g7',.2,1.5,20,16],['g10',.36,.56,52,-10],['g8',.22,1.25,4,10]];
+const F=[['m1',.2,1.33,14,-16],['m3',.34,.75,54,14],['m2',.21,1.33,28,-10],['m4',.22,1.33,70,18],['m5',.34,.61,8,-18],['m7',.21,1.33,46,12],['m6',.18,1.33,76,-14],['m8',.2,1.5,20,16],['g10',.36,.56,52,-10],['g8',.22,1.25,4,10]];
 /* spiral gallery: WebGL, curved planes on a helix that the scroll drives through the camera */
 const Helix=(()=>{
 const ASP=540/330,TW=1024,TH=1024,COLS=16,ROWS=8,MIN=16;
@@ -566,7 +566,7 @@ return function(canvas,slides,opt,progress){
 })();
 
 const hxSec=document.getElementById('gallery'),hxSt=hxSec.querySelector('.stick'),hxC=document.getElementById('hx');let hxOk=false;
-try{const slides=[['m1',50,57],['m3',50,53],['m2',50,42],['m4',50,41],['m5',50,50],['m7',50,47],['m6',50,56],['g7',50,34],['g10',50,50],['g8',50,38]].map(([f,fx,fy])=>({src:''+f+'.webp',fx,fy}));
+try{const slides=[['m1',50,57],['m3',50,53],['m2',50,42],['m4',50,41],['m5',50,50],['m7',50,47],['m6',50,56],['m8',50,49],['g10',50,50],['g8',50,38]].map(([f,fx,fy])=>({src:''+f+'.webp',fx,fy}));
  const prog=()=>{const r=hxSec.getBoundingClientRect(),top=parseFloat(getComputedStyle(hxSt).top)||0,span=Math.max(1,hxSec.offsetHeight-hxSt.offsetHeight);return Math.max(0,Math.min(1,(top-r.top)/span))};
  const hx=Helix(hxC,slides,{cardSize:1.4,face:.25,flow:'upRight',hold:.12,rise:1.7,turn:1,spread:1,hoverZoom:true,animate:!rm},prog);
  if(hx){hxOk=true;const sz=()=>{const r=hxC.getBoundingClientRect();if(!r.width||!r.height)return;const d=Math.min(2,devicePixelRatio||1,Math.sqrt(6e6/(r.width*r.height)));hx.resize(Math.round(r.width*d),Math.round(r.height*d),r.width,r.height)};
