@@ -254,10 +254,21 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;text-transform:none;letter-
 .q .box{position:absolute;left:120px;right:20px;bottom:20px;background:#fff;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;min-height:122px;transition:min-height .8s var(--e)}
 .q blockquote{margin:0;font-size:18px;line-height:1.4;max-height:0;opacity:0;overflow:hidden;transition:max-height .8s var(--e),opacity .5s}
 .q blockquote::before{content:"\201C";display:block;font:400 64px/.6 var(--serif);margin:14px 0 18px}
-.q:hover .box,.q:focus-within .box{min-height:80%}.q:hover blockquote,.q:focus-within blockquote{max-height:320px;opacity:1}
+.q:hover .box,.q:focus-within .box{min-height:80%}.q:hover blockquote,.q:focus-within blockquote{max-height:460px;opacity:1}
 .q h3{font-size:40px;line-height:1.2;margin-top:auto}.q h3+p{margin-top:4px}
 .q button{position:absolute;inset:0;opacity:0;border:0;background:none;cursor:default}
 .q .plink{position:relative;z-index:2;align-self:flex-start;margin-top:10px;font-size:14px;text-transform:uppercase;border-bottom:1px dashed currentColor}.q .plink:hover{color:var(--blue)}
+.q .box{z-index:2}.q .qv{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s var(--e);pointer-events:none}
+.q .qv.on{opacity:1}
+.q .vpill{position:absolute;inset:auto auto auto auto;top:20px;left:20px;z-index:3;opacity:1;display:inline-flex;align-items:center;gap:9px;padding:9px 14px 9px 11px;background:#fff;border-radius:999px;font-size:13px;line-height:1;text-transform:uppercase;cursor:pointer;transition:background .3s}
+.q .vpill:hover,.q .vpill:focus-visible{background:var(--yellow)}.q .vpill:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.q .vpill i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-style:normal}.q .vpill svg{width:8px;height:9px;margin-left:2px}
+.vmod{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:rgba(3,1,9,.86);opacity:0;visibility:hidden;transition:opacity .4s var(--e),visibility .4s}
+.vmod.open{opacity:1;visibility:visible}
+.vmod video{display:block;max-width:min(92vw,1100px);max-height:84vh;background:#000}
+.vmod .vx{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;cursor:pointer;font-size:22px;line-height:1}
+.vmod figcaption{color:#fff;margin-top:14px;font-size:14px;text-align:center}
+@media(max-width:800px){.q blockquote{font-size:14px;line-height:1.38}.q blockquote::before{font-size:48px;margin:8px 0 12px}.q:hover .box,.q:focus-within .box{min-height:95%}.q h3{font-size:32px}}
 .arrows{display:flex;gap:9px;justify-content:center;margin-top:44px}
 .arrows button{width:50px;height:50px;border-radius:50%;border:1px dashed var(--ink);background:none;cursor:pointer;display:grid;place-items:center}.arrows button:hover{background:rgba(255,255,255,.5)}
 .tst .note{margin-top:24px}
@@ -467,7 +478,20 @@ new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?start():stop()),{roo
 /* client cards */
 const Q=[{n:'Priyanka Vergadia',i:'PV',r:'Ex-Senior Director at Microsoft. Ex-Google',c:'#fde3f1'},{n:'Kevin Naughton Jr.',i:'KN',r:'Co-founder, Devlaunch. Ex-Google and Amazon',c:'#d9ecff'},{n:'Sai Kumar Bysani',i:'SB',r:'Lead Data Analyst at Blue Cross Blue Shield',c:'#bfe9d4',w:'Two things I love about working with Cherry Media: communication and creativity. Communication is on point. I get replies within a few minutes. And creativity, you guys are so creative. I probably haven’t seen a team this creative in my two years of creating content. You’re great with communication, creativity and growth tactics too.'},{n:'Jugal Bhatt',i:'JB',r:'AI Engineer at Amazon. Ex-LiteLLM (YC)',c:'#fff7a8',w:'Working with Cherry Media isn’t just about the deliverables. They’re hyper-focused on ROI, sometimes more than I am, and that’s what I love about them. They’ll care about your account more than even you will.'},{n:'Shubham Londhe',i:'SL',r:'Founder, TrainWithShubham',c:'#ffd9c2'},{n:'Nikin Tharan',i:'NT',r:'Co-founder, Openventure',c:'#e4dcff'},{n:'Sairam Sundaresan',i:'SS',r:'AI engineering leader. Author, AI for the Rest of Us',c:'#fff1c9'},{n:'Sohan Sethi',i:'SS',r:'Data Analytics Manager at HCSC',c:'#ffe1d6'}];
 const rail=document.getElementById('rail');
-rail.innerHTML=Q.map(q=>{const p=P[q.n]||{};return `<article class="q">${pic(q,'q','Photo slot for '+esc(q.n),false)}<div class="box"><blockquote>${q.w?esc(q.w):esc(q.n.split(' ')[0])+'’s words go here. Two or three lines on what working with Cherry changed.'}</blockquote><h3>${esc(q.n)}</h3><p>${esc(q.r)}</p>${p.u?`<a class="plink" href="${p.u}" target="_blank" rel="noopener">${esc(p.l)} &#8599;</a>`:''}</div><button aria-label="Show quote from ${esc(q.n)}"></button></article>`}).join('');
+rail.innerHTML=Q.map(q=>{const p=P[q.n]||{};return `<article class="q">${pic(q,'q','Photo slot for '+esc(q.n),false)}<div class="box"><blockquote>${q.w?esc(q.w):esc(q.n.split(' ')[0])+'’s words go here. Two or three lines on what working with Cherry changed.'}</blockquote><h3>${esc(q.n)}</h3><p>${esc(q.r)}</p>${p.u?`<a class="plink" href="${p.u}" target="_blank" rel="noopener">${esc(p.l)} &#8599;</a>`:''}</div><button aria-label="Show quote from ${esc(q.n)}"></button>${q.v?`<video class="qv" muted playsinline loop preload="none" data-src="${q.v}.mp4" aria-hidden="true"></video><button class="vpill" type="button" data-v="${q.v}" data-n="${esc(q.n)}"><i><svg viewBox="0 0 8 9" aria-hidden="true"><path d="M0 0l8 4.5L0 9z" fill="currentColor"/></svg></i>Video testimonial</button>`:''}</article>`}).join('');
+/* video testimonials: muted preview while hovering the card, full video with sound in a lightbox */
+(()=>{const hov=matchMedia('(hover:hover)').matches;
+rail.querySelectorAll('.q').forEach(c=>{const v=c.querySelector('.qv');if(!v||!hov||rm)return;
+ c.addEventListener('mouseenter',()=>{if(!v.src)v.src=v.dataset.src;v.currentTime=0;v.play().then(()=>v.classList.add('on')).catch(()=>{})});
+ c.addEventListener('mouseleave',()=>{v.classList.remove('on');setTimeout(()=>v.pause(),500)})});
+const m=document.createElement('div');m.className='vmod';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Video testimonial');
+m.innerHTML='<figure style="margin:0"><video controls playsinline></video><figcaption></figcaption></figure><button class="vx" type="button" aria-label="Close video">&times;</button>';
+document.body.appendChild(m);const mv=m.querySelector('video'),cap=m.querySelector('figcaption'),x=m.querySelector('.vx');let back=null;
+const close=()=>{m.classList.remove('open');mv.pause();mv.removeAttribute('src');mv.load();if(back)back.focus()};
+rail.querySelectorAll('.vpill').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();back=b;mv.src=''+b.dataset.v+'.mp4';cap.textContent=b.dataset.n;m.classList.add('open');mv.play().catch(()=>{});x.focus()}));
+x.addEventListener('click',close);m.addEventListener('click',e=>{if(e.target===m)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&m.classList.contains('open'))close()});
+})();
 const step=d=>{const c=rail.querySelector('.q');rail.scrollBy({left:d*(c?c.offsetWidth+20:520),behavior:'smooth'})};
 document.getElementById('prev').addEventListener('click',()=>step(-1));
 document.getElementById('next').addEventListener('click',()=>step(1));
