@@ -195,7 +195,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;text-transform:none;letter-
   <div class="card">
     <div class="main">
       <h1 class="split" id="ctH">Let’s Build Something People Follow</h1>
-      <p class="lede">Tell us a little about you. We read every message and reply within two working days.</p>
+      <p class="lede">Tell us a little about you, then book a call with us right away.</p>
       <div class="who" role="group" aria-labelledby="whoL"><span id="whoL">Who are you?</span>
         <div class="seg"><button type="button" data-who="creator" aria-pressed="true">A creator</button><button type="button" data-who="brand" aria-pressed="false">A brand or agency</button></div>
       </div>
@@ -241,7 +241,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:400;text-transform:none;letter-
         <p class="err" role="alert"></p>
       </form>
 
-      <div class="done" aria-live="polite"><h2>Thank you, we got it.</h2><p id="doneP">We read every application ourselves and will get back to you within two working days.</p><div class="book"><h3>Now book a call</h3><p>Pick a 30 minute slot with Muskan. Times show in your own timezone, and you get a Google Meet link by email.</p><iframe id="bookF" title="Book a 30 minute call with Muskan" data-src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2UBxE--EAaA-rqNjVn2ov_USHA414XlOTUEhXgVqi2Zz674s4nVZZAPTTnZjv7vO_-Lhni--1K?gv=true" loading="lazy"></iframe><a class="bklink" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2UBxE--EAaA-rqNjVn2ov_USHA414XlOTUEhXgVqi2Zz674s4nVZZAPTTnZjv7vO_-Lhni--1K" target="_blank" rel="noopener">Open the calendar in a new tab</a></div></div>
+      <div class="done" aria-live="polite"><h2>Thank you, we got it.</h2><p id="doneP">Go ahead and book a call below.</p><div class="book"><h3>Book a call</h3><p>Pick a 30 minute slot with Muskan. Times show in your own timezone, and you get a Google Meet link by email.</p><iframe id="bookF" title="Book a 30 minute call with Muskan" data-src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2UBxE--EAaA-rqNjVn2ov_USHA414XlOTUEhXgVqi2Zz674s4nVZZAPTTnZjv7vO_-Lhni--1K?gv=true" loading="lazy"></iframe><a class="bklink" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2UBxE--EAaA-rqNjVn2ov_USHA414XlOTUEhXgVqi2Zz674s4nVZZAPTTnZjv7vO_-Lhni--1K" target="_blank" rel="noopener">Open the calendar in a new tab</a></div></div>
     </div>
     <aside>
       <figure class="pic"><img id="picC" src="intro.webp" alt="A woman holding a camera on a hillside at sunset"><img id="picB" class="off" src="svc-brand.webp" alt="A smiling man in a beige jacket talking on the phone" loading="lazy"></figure>
@@ -421,7 +421,7 @@ const send=async f=>{const err=f.querySelector('.err');err.textContent='';
  const kind=f.dataset.kind;const body={_subject:`New ${kind.toLowerCase()} enquiry from ${d.name}`,_template:'table',_captcha:'false',type:kind,...d};
  const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.style.opacity=.6;
  try{const r=await fetch('https://formsubmit.co/ajax/'+TO,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)});
-  if(!r.ok)throw 0;const bf=document.getElementById('bookF');if(!bf.src)bf.src=bf.dataset.src;ct.classList.add('sent');document.getElementById('doneP').textContent=kind==='Creator'?'We read every application ourselves. Grab a time below so we can talk it through.':'Grab a time below and we will come to the call ready.';ct.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})}
+  if(!r.ok)throw 0;const bf=document.getElementById('bookF');if(!bf.src)bf.src=bf.dataset.src;ct.classList.add('sent');document.getElementById('doneP').textContent='Go ahead and book a call below.';ct.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'})}
  catch(_){const txt=Object.entries(body).filter(([k])=>k[0]!=='_').map(([k,v])=>k+': '+v).join('\n');
   err.innerHTML='Something went wrong sending this. <a href="mailto:'+TO+'?subject='+encodeURIComponent(body._subject)+'&body='+encodeURIComponent(txt)+'" style="text-decoration:underline">Send it by email instead</a>, or <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2UBxE--EAaA-rqNjVn2ov_USHA414XlOTUEhXgVqi2Zz674s4nVZZAPTTnZjv7vO_-Lhni--1K" target="_blank" rel="noopener" style="text-decoration:underline">book a call directly</a>.'}
  finally{btn.disabled=false;btn.style.opacity=''}};
